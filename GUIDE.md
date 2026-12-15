@@ -34,3 +34,24 @@ English science Shorts. Flat cartoon look, "what if Earth made one tiny mistake?
 10. What if gravity doubled for one minute?
 11. What if a teaspoon of neutron star landed on your table?
 12. What if Earth had two moons?
+
+# Growth plan
+No one can promise a viral video. The aim is many good attempts, and learning from each.
+
+## Schedule
+- 1 Short a day. Public at 22:00 Cairo (3 pm New York). Fridays at 23:00 Cairo (4 pm New York).
+- From episode 15 on: if the numbers are flat, test 18:30 Cairo on alternate days for 2 weeks and keep the better slot. YouTube itself says that the hour is not a ranking factor, so quality comes first.
+
+## What each Short must do
+- Frame 1 moves and shows the disaster or the question. No greeting, no logo intro.
+- A new visual or fact every 2 to 4 seconds. The surprise sits at about 70% of the length.
+- The end runs into the start, so that a replay feels natural. No "subscribe" speech.
+- The description asks 1 question that is easy to answer ("Equator or North Pole?").
+
+## Learning loop
+- Daily: views, average_view_percentage and subscribers_gained for each Short.
+- Sunday review in LOG.md: best 2 and worst 2, the likely reason (topic, hook, length), and 1 thing to change next week.
+- Average percentage viewed under 70%: shorten to 20 to 28 seconds and rewrite the first line.
+- A Short with 3 times the channel's median views: make a true sequel within 3 days (same topic, new question, new scenes).
+- Judge the channel at 30 Shorts, not at 5. Never delete and upload again to "retry".
+- No bought views, sub4sub, comment bots or misleading titles.
