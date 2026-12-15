@@ -1,0 +1,8 @@
+#!/bin/bash
+# One-time tools for a fresh workspace: voice model (Kokoro, Apache 2.0) and a speech checker.
+set -e; mkdir -p ~/oops_models; cd ~/oops_models
+python3 -c "import sherpa_onnx,soundfile,scipy,playwright" 2>/dev/null || pip install --break-system-packages -q sherpa-onnx soundfile scipy playwright
+R=https://github.com/k2-fsa/sherpa-onnx/releases/download
+[ -d kokoro-multi-lang-v1_0 ] || curl -sL $R/tts-models/kokoro-multi-lang-v1_0.tar.bz2 | tar xj
+[ -d sherpa-onnx-whisper-base.en ] || curl -sL $R/asr-models/sherpa-onnx-whisper-base.en.tar.bz2 | tar xj
+echo ready
