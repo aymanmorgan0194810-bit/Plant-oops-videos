@@ -6,4 +6,5 @@
 
 # What the numbers say
 (newest first, 1 line a week)
+- 2026-12-16 (review, 14:25 Cairo): 001 on YouTube about 1,040 views, 9 likes, 0 comments (data may lag); on TikTok 715 views, 23 likes, 2 shares, 0 comments, 15.8 s average, 32% watched to the end, 62% still there at 3 s, 99% from For You. Weakest point: the first 3 seconds.
 - 2026-12-16 (daily): 001 after about 14 hours: YouTube 1,037 views, 9 likes, 0 comments (average % viewed not reported yet); TikTok 462 views, 20 likes, 31% watched to the end, 15.4 s average. So 002 is shorter (27 s).

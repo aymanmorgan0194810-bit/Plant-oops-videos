@@ -25,6 +25,7 @@ English science Shorts. Flat cartoon look, "what if Earth made one tiny mistake?
 1. USED (002). What happens if you jump out of a moving car, like in GTA 6? (physics; say clearly do not try it; no game art)
 **NEXT: approved by Ayman for 2026-12-17 (episode 003). Make this one before the numbered ideas, then mark it USED.**
 - What if you jumped into a hole through Earth? About 25 s. Beats: (1) he jumps in at frame 1; (2) he speeds up past Earth's layers, dinosaurs watch him; (3) weightless at the centre, but his speed carries him on; (4) surprise: after about 40 minutes he pops out on the other side, waves to a penguin, and falls back in; (5) back and forth forever, "Oops", and the last frame runs into the first. Ask "Where would YOU come out?" in the description. Confirm all numbers in 2 sources first; say that air and heat are ignored.
+- Opening (approved by Ayman): frame 1 shows him ALREADY falling at speed, the question spoken over it within the first 2 seconds. No digging, no standing at the edge, no set-up. This replaces beat 1. Put a new visual event in each of seconds 1, 2, 3 and 5. Reason: on TikTok 001 kept 82% at 1 s, 62% at 3 s, 51% at 6 s and 25% at the end. For the loop, the last frame must show him falling again, matching frame 1.
 
 2. What if you fell into Jupiter?
 3. What if the Moon vanished tonight?
