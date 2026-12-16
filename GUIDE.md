@@ -22,7 +22,7 @@ English science Shorts. Flat cartoon look, "what if Earth made one tiny mistake?
 - Title under 60 characters with #shorts. Description: 2 short lines that ask the viewer something, 3 to 5 hashtags.
 
 ## Ideas (take the first unused one; add better ones that the numbers suggest)
-1. What happens if you jump out of a moving car, like in GTA 6? (physics; say clearly do not try it; no game art)
+1. USED (002). What happens if you jump out of a moving car, like in GTA 6? (physics; say clearly do not try it; no game art)
 2. What if you fell into Jupiter?
 3. What if the Moon vanished tonight?
 4. What if Earth lost its oxygen for 5 seconds?
@@ -34,6 +34,8 @@ English science Shorts. Flat cartoon look, "what if Earth made one tiny mistake?
 10. What if gravity doubled for one minute?
 11. What if a teaspoon of neutron star landed on your table?
 12. What if Earth had two moons?
+
+Voice tip: the voice model skips words that it does not know ("GTA", "that's"). Look for "OOV word skipped" in the voice.py output; spell letters as "gee tee eh".
 
 # Growth plan
 No one can promise a viral video. The aim is many good attempts, and learning from each.
