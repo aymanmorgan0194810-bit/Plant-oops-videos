@@ -6,3 +6,6 @@ R=https://github.com/k2-fsa/sherpa-onnx/releases/download
 [ -d kokoro-multi-lang-v1_0 ] || curl -sL $R/tts-models/kokoro-multi-lang-v1_0.tar.bz2 | tar xj
 [ -d sherpa-onnx-whisper-base.en ] || curl -sL $R/asr-models/sherpa-onnx-whisper-base.en.tar.bz2 | tar xj
 echo ready
+# words that the voice model skips: give it their sounds (add new ones here)
+X=kokoro-multi-lang-v1_0/lexicon-us-en.txt
+grep -q "^minutes " $X || echo "minutes m ˈ ɪ n ə t s" >> $X
