@@ -9,6 +9,7 @@
 
 # What the numbers say
 (newest first, 1 line a week)
+- 2026-12-19 (Ayman's Studio screenshot, 28 days): Viewed vs swiped away: channel 42.9% stayed. 001 47.7%, 002 42.8%, 003 33.9% (worst, although it had the best TikTok completion). More than half swipe away in the first moment. Next: frame 1 needs one big clear subject (planet or moon face) on a clean background, with the question on screen from frame 0. Check 004 and 005 here when they show up.
 - 2026-12-19 (daily, 12:00 Cairo): YouTube lifetime 001 1,158, 002 1,363, 003 1,178, 004 936 (about 15 h, 10 likes, 2 comments, best start); channel 6 subs. Avg viewed (7 d): 001 107%, 002 59%. TikTok 001 862 (33% full), 002 374 (30%), 003 412 (42% full, 1 follower); 004 not on TikTok in the data yet. Short looping space videos do best, so 005 is the Moon, 19 s, loops.
 - 2026-12-18 (daily, 12:00 Cairo): YouTube lifetime 001 1,159, 002 1,358, 003 526 (14 h); 001 avg viewed 109.6%, 1 sub (channel 2 subs); 0 comments. TikTok 001 862 (33% full), 002 371 (30%), 003 296 views but best 40% full watch, 13.9 s of 23.9 s, 1 new follower. Mid-fall start + loop helped completion, so 004 starts mid-fall, is 20 s and loops.
 - 2026-12-17 (daily, 11:45 Cairo): YouTube lifetime views 001 1,082 (10 likes), 002 1,121 (8 likes, after 14 hours), 0 comments; average % viewed and subscribers still not reported. TikTok 001 859 views, 33% to the end, 16.3 s; 002 284 views, 30% to the end, 14.5 s; 0 comments, 0 new followers. 002 at 3 s: 64% (001: 63%), so a shorter video alone did not help. 003 is 24 s, starts mid-fall and loops.
