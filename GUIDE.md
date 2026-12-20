@@ -28,11 +28,11 @@ English science Shorts. Flat cartoon look, "what if Earth made one tiny mistake?
 - Opening (approved by Ayman): frame 1 shows him ALREADY falling at speed, the question spoken over it within the first 2 seconds. No digging, no standing at the edge, no set-up. This replaces beat 1. Put a new visual event in each of seconds 1, 2, 3 and 5. Reason: on TikTok 001 kept 82% at 1 s, 62% at 3 s, 51% at 6 s and 25% at the end. For the loop, the last frame must show him falling again, matching frame 1.
 
 2. USED (004), made 2026-12-18. What if you fell into Jupiter?
-3. What if the Moon vanished tonight?
+3. USED (005), made 2026-12-19. What if the Moon vanished tonight?
 4. What if Earth lost its oxygen for 5 seconds?
 6. What if all the ice melted overnight?
 7. What if Earth had rings like Saturn?
-8. What if the Sun went out? (8 minutes 20 seconds)
+8. USED (006), made 2026-12-20. What if the Sun went out? (8 minutes 20 seconds)
 9. What if everyone on Earth jumped at once?
 10. What if gravity doubled for one minute?
 11. What if a teaspoon of neutron star landed on your table?
