@@ -4,7 +4,9 @@ This section wins over everything below it where they differ.
 The red delivery guy takes a pizza to a different world in each episode, and a REAL fact of that world ruins it. 008 (Venus) is the quality bar: watch its frames first. Real-looking 3D light and shadow, cute characters.
 
 ## Order, one a day
-008 Venus (done) - 009 Mercury - 010 Mars - 011 Jupiter - 012 Saturn - 013 Uranus - 014 Neptune - 015 Pluto. After 015 stop the series and compare (see below).
+008 Venus (video finished; see UPLOAD FIRST) - 009 Mercury - 010 Mars - 011 Jupiter - 012 Saturn - 013 Uranus - 014 Neptune - 015 Pluto. After 015 stop the series and compare (see below).
+
+UPLOAD FIRST: while the 008 row in LOG.md says NOT UPLOADED, that day's episode IS 008. Do not make a new one: check that the channel does not have it yet, then upload `Planet_Oops_08_Pizza_To_Venus.mp4` as it is, with the title and description in `episodes/008/upload.md`, for 22:00 Cairo that day, put its id and date in LOG.md, and send Ayman the mp4 and the TikTok caption from that same file. Windsor allows 1 YouTube upload a day (resets at midnight Pacific, 10:00 Cairo), so never use the day's upload for anything else.
 
 ## Every episode has
 1. Frame 1 = the ruined pizza at the customer's door, big and clear with the sound off, the guy shocked. The line: "This pizza was delivered to ...".
