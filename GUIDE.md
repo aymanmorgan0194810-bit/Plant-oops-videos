@@ -1,3 +1,35 @@
+# CURRENT SERIES: "Pizza to every planet" (agreed with Ayman on 22 Dec 2026)
+This section wins over everything below it where they differ.
+
+The red delivery guy takes a pizza to a different world in each episode, and a REAL fact of that world ruins it. 008 (Venus) is the quality bar: watch its frames first. Real-looking 3D light and shadow, cute characters.
+
+## Order, one a day
+008 Venus (done) - 009 Mercury - 010 Mars - 011 Jupiter - 012 Saturn - 013 Uranus - 014 Neptune - 015 Pluto. After 015 stop the series and compare (see below).
+
+## Every episode has
+1. Frame 1 = the ruined pizza at the customer's door, big and clear with the sound off, the guy shocked. The line: "This pizza was delivered to ...".
+2. Then how it happened: 2 or 3 real facts of that world, each one a visible event, not a label. 14 to 20 seconds.
+3. A short happy moment, or hope, just before the disaster.
+4. A new local customer with a funny look that fits the world, a phone with ONE STAR and a review of 1 to 3 words, a new joke every time ("Too crispy" is used).
+5. "Oops!", and the last frame matches frame 1, so it loops.
+New sets, colours, customer, camera moves and jokes each time. Reuse only the guy, the cap, the box, the scooter and the review. If two episodes could be swapped without anyone noticing, make it again.
+Other channels have made pizza-in-space videos: do not copy them. Our edge is the character, the joke and the picture.
+
+## Facts
+Confirm each number in 2 good sources (NASA first). Gas giants have no ground: he falls, he never lands. Say "about" or "could" where it is due. A cartoon guy may survive; the science around him must be right.
+
+## How (3D)
+1. `bash kit/setup.sh`, copy `episodes/008` to the next number, rewrite `script.json`, `scene3d.js`, `cues.py`.
+2. `python3 kit/voice.py episodes/NNN`: HEARD must match SAID. For "OOV word skipped", add the word's sounds to `kit/setup.sh`, spelled like its stem in the lexicon.
+3. `python3 kit/film3d.py NNN still`, LOOK at `out/sheet.jpg`: both faces visible, no caption over a face, no counter over the action, smoke soft, colours not muddy. Fix and look again.
+4. `python3 kit/mix.py episodes/NNN`, `python3 kit/film3d.py NNN video`, look at frames of `out/final.mp4`.
+5. Use no planet photo textures unless the licence is known (NASA, or CC BY with credit in the description).
+
+## After 015
+In LOG.md compare 008 to 015 with 001 to 007: median views, average viewed, "stayed to watch" (43% before the series, from Ayman's screenshot of 19 Dec). A hit = 3 times the channel's median. Tell Ayman plainly if it did not work, and propose the next step. Until he answers, go on with new worlds (the Moon, Titan, Io, the Sun).
+
+---
+
 # Planet Oops: how an episode is made
 
 English science Shorts. Flat cartoon look, "what if Earth made one tiny mistake?", dry humour, every episode ends with the planet and "Oops".

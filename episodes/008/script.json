@@ -1,0 +1,8 @@
+{"title":"I Delivered A Pizza To Venus","lines":[
+{"say":"This pizza was delivered to Venus.","caps":[["THIS PIZZA WAS",12],["DELIVERED TO VENUS",18]],"gap":0.12,"speed":1.08},
+{"say":"First, it fell through clouds of sulfuric acid.","caps":[["FIRST, IT FELL THROUGH",19],["CLOUDS OF SULFURIC ACID",22]],"gap":0.1,"speed":1.12},
+{"say":"Then the air pressure crushed the scooter.","caps":[["THEN THE AIR PRESSURE",20],["CRUSHED THE SCOOTER",20]],"gap":0.2,"speed":1.1},
+{"say":"The ground is four hundred sixty five degrees.","caps":[["THE GROUND IS",11],["465 DEGREES!",27]],"gap":0.12,"speed":1.12},
+{"say":"As hot as a real pizza oven!","caps":[["AS HOT AS A",9],["REAL PIZZA OVEN!",16]],"gap":0.25,"speed":1.08},
+{"say":"So the pizza was perfect, for about one minute.","caps":[["SO THE PIZZA WAS PERFECT",23],["FOR ABOUT ONE MINUTE",18]],"gap":0.35,"speed":1.08},
+{"say":"One star. Oops!","caps":[["ONE STAR",9]],"gap":0.75,"speed":1.0}]}

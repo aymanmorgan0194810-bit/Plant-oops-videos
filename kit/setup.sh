@@ -11,3 +11,5 @@ X=kokoro-multi-lang-v1_0/lexicon-us-en.txt
 grep -q "^minutes " $X || echo "minutes m ˈ ɪ n ə t s" >> $X
 grep -q "^seasons " $X || echo "seasons s ˈ i z ᵊ n z" >> $X
 grep -q "^earth's " $X || echo "earth's ˈ ɜ ɹ θ s" >> $X
+grep -q "^delivered " $X || echo "delivered d ə l ˈ ɪ v ə ɹ d" >> $X
+grep -q "^degrees " $X || echo "degrees d ə ɡ ɹ ˈ i z" >> $X
