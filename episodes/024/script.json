@@ -1,0 +1,177 @@
+{
+"title": "The Sun Will Eat Us All",
+"lines": [
+{
+"who": "mercury",
+"say": "Guys! I found the Sun's diary!",
+"caps": [
+[
+"GUYS! I FOUND",
+16
+],
+[
+"THE SUN'S DIARY!",
+19
+]
+],
+"gap": 0.25,
+"sid": 15,
+"pitch": 1.28,
+"speed": 1.02,
+"sfx": "gasp",
+"mood": "tense"
+},
+{
+"who": "sun",
+"say": "Give that back!",
+"caps": [
+[
+"GIVE THAT BACK!",
+18
+]
+],
+"gap": 0.2,
+"sid": 17,
+"pitch": 0.96,
+"speed": 0.98,
+"sfx": "boom",
+"mood": "tense"
+},
+{
+"who": "mercury",
+"say": "Page five billion. Today, I become a red giant.",
+"caps": [
+[
+"PAGE 5 BILLION",
+23
+],
+[
+"TODAY, I BECOME A RED GIANT",
+30
+]
+],
+"gap": 0.3,
+"sid": 15,
+"pitch": 1.28,
+"speed": 1.02,
+"sfx": "heart",
+"mood": "dark"
+},
+{
+"who": "venus",
+"say": "A red giant? What does that mean?",
+"caps": [
+[
+"A RED GIANT?",
+15
+],
+[
+"WHAT DOES THAT MEAN?",
+23
+]
+],
+"gap": 0.2,
+"sid": 2,
+"pitch": 0.95,
+"speed": 0.96,
+"sfx": "",
+"mood": "tense"
+},
+{
+"who": "mercury",
+"say": "First, I eat Mercury. That is me!",
+"caps": [
+[
+"FIRST, I EAT MERCURY",
+23
+],
+[
+"THAT IS ME!",
+14
+]
+],
+"gap": 0.25,
+"sid": 15,
+"pitch": 1.28,
+"speed": 1.02,
+"sfx": "gasp",
+"mood": "funny"
+},
+{
+"who": "mercury",
+"say": "Then I eat Venus.",
+"caps": [
+[
+"THEN I EAT",
+13
+],
+[
+"VENUS",
+8
+]
+],
+"gap": 0.25,
+"sid": 15,
+"pitch": 1.28,
+"speed": 1.02,
+"sfx": "boom",
+"mood": "dark"
+},
+{
+"who": "earth",
+"say": "And me?",
+"caps": [
+[
+"AND ME?",
+10
+]
+],
+"gap": 0.5,
+"sid": 3,
+"pitch": 1.0,
+"speed": 0.96,
+"sfx": "heart",
+"mood": "sad"
+},
+{
+"who": "sun",
+"say": "Maybe. I am still thinking about it.",
+"caps": [
+[
+"MAYBE.",
+9
+],
+[
+"I AM STILL THINKING ABOUT IT",
+31
+]
+],
+"gap": 0.45,
+"sid": 17,
+"pitch": 0.96,
+"speed": 0.98,
+"sfx": "thunder",
+"mood": "dark"
+},
+{
+"who": "pluto",
+"say": "Then we vote the Sun out!",
+"caps": [
+[
+"THEN WE VOTE",
+15
+],
+[
+"THE SUN OUT!",
+15
+]
+],
+"gap": 1.3,
+"sid": 18,
+"pitch": 1.16,
+"speed": 0.95,
+"sfx": "thunder",
+"mood": "dark"
+}
+]
+}

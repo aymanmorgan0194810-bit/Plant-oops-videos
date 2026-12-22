@@ -1,0 +1,185 @@
+{
+"title": "Mars Is Hiding Something",
+"lines": [
+{
+"who": "earth",
+"say": "Mars, why is your suitcase leaking?",
+"caps": [
+[
+"MARS, WHY IS",
+15
+],
+[
+"YOUR SUITCASE LEAKING?",
+25
+]
+],
+"gap": 0.3,
+"sid": 3,
+"pitch": 1.0,
+"speed": 0.96,
+"sfx": "splash",
+"mood": "tense"
+},
+{
+"who": "mars",
+"say": "That is nothing! Do not open it!",
+"caps": [
+[
+"THAT IS NOTHING!",
+19
+],
+[
+"DO NOT OPEN IT!",
+18
+]
+],
+"gap": 0.25,
+"sid": 13,
+"pitch": 1.02,
+"speed": 1.0,
+"sfx": "gasp",
+"mood": "funny"
+},
+{
+"who": "neptune",
+"say": "It is water! Mars has water!",
+"caps": [
+[
+"IT IS WATER!",
+15
+],
+[
+"MARS HAS WATER!",
+18
+]
+],
+"gap": 0.25,
+"sid": 21,
+"pitch": 1.02,
+"speed": 1.02,
+"sfx": "splash",
+"mood": "tense"
+},
+{
+"who": "mars",
+"say": "Fine! I had rivers once. I had lakes.",
+"caps": [
+[
+"FINE! I HAD RIVERS ONCE",
+26
+],
+[
+"I HAD LAKES",
+14
+]
+],
+"gap": 0.3,
+"sid": 13,
+"pitch": 1.02,
+"speed": 1.0,
+"sfx": "",
+"mood": "sad"
+},
+{
+"who": "earth",
+"say": "What happened to you?",
+"caps": [
+[
+"WHAT HAPPENED",
+16
+],
+[
+"TO YOU?",
+10
+]
+],
+"gap": 0.25,
+"sid": 3,
+"pitch": 1.0,
+"speed": 0.96,
+"sfx": "heart",
+"mood": "sad"
+},
+{
+"who": "mars",
+"say": "I lost my magnetic shield. Then someone blew my air away.",
+"caps": [
+[
+"I LOST MY MAGNETIC SHIELD",
+28
+],
+[
+"THEN SOMEONE BLEW MY AIR AWAY",
+32
+]
+],
+"gap": 0.35,
+"sid": 13,
+"pitch": 1.02,
+"speed": 1.0,
+"sfx": "whoosh",
+"mood": "sad"
+},
+{
+"who": "venus",
+"say": "Someone? Who?",
+"caps": [
+[
+"SOMEONE?",
+11
+],
+[
+"WHO?",
+7
+]
+],
+"gap": 0.4,
+"sid": 2,
+"pitch": 0.95,
+"speed": 0.96,
+"sfx": "heart",
+"mood": "tense"
+},
+{
+"who": "mars",
+"say": "His wind never stops. It was the Sun.",
+"caps": [
+[
+"HIS WIND NEVER STOPS",
+23
+],
+[
+"IT WAS THE SUN",
+17
+]
+],
+"gap": 0.5,
+"sid": 13,
+"pitch": 1.02,
+"speed": 1.0,
+"sfx": "thunder",
+"mood": "dark"
+},
+{
+"who": "sun",
+"say": "Turn off the camera.",
+"caps": [
+[
+"TURN OFF",
+11
+],
+[
+"THE CAMERA",
+13
+]
+],
+"gap": 1.2,
+"sid": 17,
+"pitch": 0.96,
+"speed": 0.98,
+"sfx": "boom",
+"mood": "dark"
+}
+]
+}

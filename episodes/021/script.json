@@ -1,0 +1,181 @@
+{
+"title": "Who Knocked Over Uranus?",
+"lines": [
+{
+"who": "uranus",
+"say": "Somebody hit me. And I want to know who.",
+"caps": [
+[
+"SOMEBODY HIT ME",
+18
+],
+[
+"AND I WANT TO KNOW WHO",
+25
+]
+],
+"gap": 0.3,
+"sid": 25,
+"pitch": 0.98,
+"speed": 0.96,
+"sfx": "boom",
+"mood": "tense"
+},
+{
+"who": "saturn",
+"say": "I thought you were just lazy!",
+"caps": [
+[
+"I THOUGHT YOU",
+16
+],
+[
+"WERE JUST LAZY!",
+18
+]
+],
+"gap": 0.2,
+"sid": 22,
+"pitch": 1.06,
+"speed": 0.98,
+"sfx": "ding",
+"mood": "funny"
+},
+{
+"who": "uranus",
+"say": "I have been on my side for billions of years!",
+"caps": [
+[
+"I HAVE BEEN ON MY SIDE",
+25
+],
+[
+"FOR BILLIONS OF YEARS!",
+25
+]
+],
+"gap": 0.25,
+"sid": 25,
+"pitch": 0.98,
+"speed": 0.96,
+"sfx": "pop",
+"mood": "funny"
+},
+{
+"who": "neptune",
+"say": "It was something bigger than Earth.",
+"caps": [
+[
+"IT WAS SOMETHING",
+19
+],
+[
+"BIGGER THAN EARTH",
+20
+]
+],
+"gap": 0.25,
+"sid": 21,
+"pitch": 1.02,
+"speed": 1.02,
+"sfx": "heart",
+"mood": "tense"
+},
+{
+"who": "earth",
+"say": "Do not look at me!",
+"caps": [
+[
+"DO NOT",
+9
+],
+[
+"LOOK AT ME!",
+14
+]
+],
+"gap": 0.2,
+"sid": 3,
+"pitch": 1.0,
+"speed": 0.96,
+"sfx": "gasp",
+"mood": "funny"
+},
+{
+"who": "uranus",
+"say": "Jupiter! Where were you that night?",
+"caps": [
+[
+"JUPITER! WHERE WERE YOU",
+26
+],
+[
+"THAT NIGHT?",
+14
+]
+],
+"gap": 0.25,
+"sid": 25,
+"pitch": 0.98,
+"speed": 0.96,
+"sfx": "boom",
+"mood": "tense"
+},
+{
+"who": "jupiter",
+"say": "I am a gas giant. I would have eaten you.",
+"caps": [
+[
+"I AM A GAS GIANT",
+19
+],
+[
+"I WOULD HAVE EATEN YOU",
+25
+]
+],
+"gap": 0.3,
+"sid": 14,
+"pitch": 0.82,
+"speed": 0.98,
+"sfx": "",
+"mood": "funny"
+},
+{
+"who": "neptune",
+"say": "Wait. There is someone in this old photo.",
+"caps": [
+[
+"WAIT. THERE IS SOMEONE",
+25
+],
+[
+"IN THIS OLD PHOTO",
+20
+]
+],
+"gap": 0.5,
+"sid": 21,
+"pitch": 1.02,
+"speed": 1.02,
+"sfx": "heart",
+"mood": "dark"
+},
+{
+"who": "uranus",
+"say": "Who is that?",
+"caps": [
+[
+"WHO IS THAT?",
+15
+]
+],
+"gap": 1.4,
+"sid": 25,
+"pitch": 0.98,
+"speed": 0.96,
+"sfx": "thunder",
+"mood": "dark"
+}
+]
+}

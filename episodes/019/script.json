@@ -1,0 +1,185 @@
+{
+"title": "Earth Has An Evil Twin",
+"lines": [
+{
+"who": "venus",
+"say": "Hello, sister. Did you miss me?",
+"caps": [
+[
+"HELLO, SISTER.",
+17
+],
+[
+"DID YOU MISS ME?",
+19
+]
+],
+"gap": 0.3,
+"sid": 2,
+"pitch": 0.95,
+"speed": 0.96,
+"sfx": "boom",
+"mood": "dark"
+},
+{
+"who": "mercury",
+"say": "Wait. You two are twins?",
+"caps": [
+[
+"WAIT.",
+8
+],
+[
+"YOU TWO ARE TWINS?",
+21
+]
+],
+"gap": 0.2,
+"sid": 15,
+"pitch": 1.28,
+"speed": 1.02,
+"sfx": "gasp",
+"mood": "funny"
+},
+{
+"who": "earth",
+"say": "We were the same size. Then she changed.",
+"caps": [
+[
+"WE WERE THE SAME SIZE",
+24
+],
+[
+"THEN SHE CHANGED",
+19
+]
+],
+"gap": 0.25,
+"sid": 3,
+"pitch": 1.0,
+"speed": 0.96,
+"sfx": "",
+"mood": "tense"
+},
+{
+"who": "venus",
+"say": "My air trapped the heat. I am hotter than an oven now.",
+"caps": [
+[
+"MY AIR TRAPPED THE HEAT",
+26
+],
+[
+"I AM HOTTER THAN AN OVEN NOW",
+31
+]
+],
+"gap": 0.25,
+"sid": 2,
+"pitch": 0.95,
+"speed": 0.96,
+"sfx": "sizzle",
+"mood": "tense"
+},
+{
+"who": "mercury",
+"say": "But I am closer to the Sun! I should be the hot one!",
+"caps": [
+[
+"BUT I AM CLOSER TO THE SUN!",
+30
+],
+[
+"I SHOULD BE THE HOT ONE!",
+27
+]
+],
+"gap": 0.25,
+"sid": 15,
+"pitch": 1.28,
+"speed": 1.02,
+"sfx": "pop",
+"mood": "funny"
+},
+{
+"who": "venus",
+"say": "Oh, honey. No.",
+"caps": [
+[
+"OH, HONEY.",
+13
+],
+[
+"NO.",
+6
+]
+],
+"gap": 0.35,
+"sid": 2,
+"pitch": 0.95,
+"speed": 0.96,
+"sfx": "ding",
+"mood": "funny"
+},
+{
+"who": "earth",
+"say": "I will never be like you!",
+"caps": [
+[
+"I WILL NEVER",
+15
+],
+[
+"BE LIKE YOU!",
+15
+]
+],
+"gap": 0.25,
+"sid": 3,
+"pitch": 1.0,
+"speed": 0.96,
+"sfx": "boom",
+"mood": "tense"
+},
+{
+"who": "venus",
+"say": "In a billion years, you could be. Ask the Sun.",
+"caps": [
+[
+"IN A BILLION YEARS, YOU COULD BE",
+35
+],
+[
+"ASK THE SUN",
+14
+]
+],
+"gap": 0.5,
+"sid": 2,
+"pitch": 0.95,
+"speed": 0.96,
+"sfx": "thunder",
+"mood": "dark"
+},
+{
+"who": "sun",
+"say": "No more questions!",
+"caps": [
+[
+"NO MORE",
+10
+],
+[
+"QUESTIONS!",
+13
+]
+],
+"gap": 1.3,
+"sid": 17,
+"pitch": 0.96,
+"speed": 0.98,
+"sfx": "boom",
+"mood": "dark"
+}
+]
+}

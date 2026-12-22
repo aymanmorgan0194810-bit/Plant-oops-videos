@@ -1,0 +1,185 @@
+{
+"title": "Jupiter's Dark Secret",
+"lines": [
+{
+"who": "jupiter",
+"say": "I protect all of you. You are welcome.",
+"caps": [
+[
+"I PROTECT ALL OF YOU",
+23
+],
+[
+"YOU ARE WELCOME",
+18
+]
+],
+"gap": 0.25,
+"sid": 14,
+"pitch": 0.82,
+"speed": 0.98,
+"sfx": "ding",
+"mood": "funny"
+},
+{
+"who": "earth",
+"say": "Really? Then explain the dinosaurs.",
+"caps": [
+[
+"REALLY?",
+10
+],
+[
+"THEN EXPLAIN THE DINOSAURS",
+29
+]
+],
+"gap": 0.35,
+"sid": 3,
+"pitch": 1.0,
+"speed": 0.96,
+"sfx": "boom",
+"mood": "tense"
+},
+{
+"who": "jupiter",
+"say": "In nineteen ninety four, a comet hit me twenty one times!",
+"caps": [
+[
+"IN 1994, A COMET",
+43
+],
+[
+"HIT ME 21 TIMES!",
+31
+]
+],
+"gap": 0.25,
+"sid": 14,
+"pitch": 0.82,
+"speed": 0.98,
+"sfx": "hits",
+"mood": "tense"
+},
+{
+"who": "saturn",
+"say": "He did take those hits.",
+"caps": [
+[
+"HE DID",
+9
+],
+[
+"TAKE THOSE HITS",
+18
+]
+],
+"gap": 0.2,
+"sid": 22,
+"pitch": 1.06,
+"speed": 0.98,
+"sfx": "",
+"mood": "sad"
+},
+{
+"who": "mars",
+"say": "But your gravity can also throw rocks at us!",
+"caps": [
+[
+"BUT YOUR GRAVITY CAN ALSO",
+28
+],
+[
+"THROW ROCKS AT US!",
+21
+]
+],
+"gap": 0.25,
+"sid": 13,
+"pitch": 1.02,
+"speed": 1.0,
+"sfx": "whoosh",
+"mood": "tense"
+},
+{
+"who": "earth",
+"say": "Jupiter. Did you throw that rock?",
+"caps": [
+[
+"JUPITER.",
+11
+],
+[
+"DID YOU THROW THAT ROCK?",
+27
+]
+],
+"gap": 0.7,
+"sid": 3,
+"pitch": 1.0,
+"speed": 0.96,
+"sfx": "heart",
+"mood": "dark"
+},
+{
+"who": "jupiter",
+"say": "I do not remember. Maybe.",
+"caps": [
+[
+"I DO NOT REMEMBER.",
+21
+],
+[
+"MAYBE.",
+9
+]
+],
+"gap": 0.5,
+"sid": 14,
+"pitch": 0.82,
+"speed": 0.98,
+"sfx": "thunder",
+"mood": "sad"
+},
+{
+"who": "earth",
+"say": "My dinosaurs had names!",
+"caps": [
+[
+"MY DINOSAURS",
+15
+],
+[
+"HAD NAMES!",
+13
+]
+],
+"gap": 0.5,
+"sid": 3,
+"pitch": 1.0,
+"speed": 0.96,
+"sfx": "gasp",
+"mood": "sad"
+},
+{
+"who": "mercury",
+"say": "Guys? Someone is at the gate.",
+"caps": [
+[
+"GUYS?",
+8
+],
+[
+"SOMEONE IS AT THE GATE",
+25
+]
+],
+"gap": 1.3,
+"sid": 15,
+"pitch": 1.28,
+"speed": 1.02,
+"sfx": "thunder",
+"mood": "dark"
+}
+]
+}

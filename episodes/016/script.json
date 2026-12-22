@@ -1,0 +1,209 @@
+{
+"title": "Pluto Got Kicked Off The Island",
+"lines": [
+{
+"who": "sun",
+"say": "Pluto, you are not a planet anymore.",
+"caps": [
+[
+"PLUTO, YOU ARE",
+17
+],
+[
+"NOT A PLANET ANYMORE",
+23
+]
+],
+"gap": 0.25,
+"sid": 17,
+"pitch": 0.96,
+"speed": 0.98,
+"sfx": "boom",
+"mood": "tense"
+},
+{
+"who": "pluto",
+"say": "What? This was my home for seventy six years!",
+"caps": [
+[
+"WHAT?",
+8
+],
+[
+"THIS WAS MY HOME",
+19
+],
+[
+"FOR 76 YEARS!",
+28
+]
+],
+"gap": 0.15,
+"sid": 18,
+"pitch": 1.16,
+"speed": 0.95,
+"sfx": "gasp",
+"mood": "tense"
+},
+{
+"who": "saturn",
+"say": "You are just too small, sweetie.",
+"caps": [
+[
+"YOU ARE JUST",
+15
+],
+[
+"TOO SMALL, SWEETIE",
+21
+]
+],
+"gap": 0.15,
+"sid": 22,
+"pitch": 1.06,
+"speed": 0.98,
+"sfx": "ding",
+"mood": "funny"
+},
+{
+"who": "pluto",
+"say": "But Mercury is small too!",
+"caps": [
+[
+"BUT MERCURY",
+14
+],
+[
+"IS SMALL TOO!",
+16
+]
+],
+"gap": 0.06,
+"sid": 18,
+"pitch": 1.16,
+"speed": 0.95,
+"sfx": "",
+"mood": "funny"
+},
+{
+"who": "mercury",
+"say": "Hey! Leave me out of this!",
+"caps": [
+[
+"HEY!",
+7
+],
+[
+"LEAVE ME OUT OF THIS!",
+24
+]
+],
+"gap": 0.2,
+"sid": 15,
+"pitch": 1.28,
+"speed": 1.02,
+"sfx": "pop",
+"mood": "funny"
+},
+{
+"who": "jupiter",
+"say": "Rule number three. You never cleared your orbit.",
+"caps": [
+[
+"RULE NUMBER THREE.",
+21
+],
+[
+"YOU NEVER CLEARED YOUR ORBIT",
+31
+]
+],
+"gap": 0.25,
+"sid": 14,
+"pitch": 0.82,
+"speed": 0.98,
+"sfx": "boom",
+"mood": "tense"
+},
+{
+"who": "earth",
+"say": "I am sorry, Pluto. My people took the vote.",
+"caps": [
+[
+"I AM SORRY, PLUTO.",
+21
+],
+[
+"MY PEOPLE TOOK THE VOTE",
+26
+]
+],
+"gap": 0.55,
+"sid": 3,
+"pitch": 1.0,
+"speed": 0.96,
+"sfx": "thunder",
+"mood": "sad"
+},
+{
+"who": "pluto",
+"say": "Earth? But I gave you my heart!",
+"caps": [
+[
+"EARTH?",
+9
+],
+[
+"BUT I GAVE YOU MY HEART!",
+27
+]
+],
+"gap": 0.55,
+"sid": 18,
+"pitch": 1.16,
+"speed": 0.95,
+"sfx": "crack",
+"mood": "sad"
+},
+{
+"who": "pluto",
+"say": "Hello? It is me. They kicked me out.",
+"caps": [
+[
+"HELLO? IT IS ME.",
+19
+],
+[
+"THEY KICKED ME OUT",
+21
+]
+],
+"gap": 0.35,
+"sid": 18,
+"pitch": 1.16,
+"speed": 0.95,
+"sfx": "ring",
+"mood": "dark"
+},
+{
+"who": "nine",
+"say": "Good. I am on my way.",
+"caps": [
+[
+"GOOD.",
+8
+],
+[
+"I AM ON MY WAY",
+17
+]
+],
+"gap": 1.5,
+"sid": 17,
+"pitch": 0.72,
+"speed": 0.92,
+"sfx": "thunder",
+"mood": "dark"
+}
+]
+}

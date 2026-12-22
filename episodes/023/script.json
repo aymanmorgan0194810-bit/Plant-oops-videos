@@ -1,0 +1,181 @@
+{
+"title": "Planet Nine Is Here",
+"lines": [
+{
+"who": "nine",
+"say": "Nobody has ever seen me. Until tonight.",
+"caps": [
+[
+"NOBODY HAS EVER SEEN ME",
+26
+],
+[
+"UNTIL TONIGHT",
+16
+]
+],
+"gap": 0.3,
+"sid": 17,
+"pitch": 0.72,
+"speed": 0.92,
+"sfx": "thunder",
+"mood": "dark"
+},
+{
+"who": "mercury",
+"say": "Who is that?",
+"caps": [
+[
+"WHO IS THAT?",
+15
+]
+],
+"gap": 0.2,
+"sid": 15,
+"pitch": 1.28,
+"speed": 1.02,
+"sfx": "gasp",
+"mood": "tense"
+},
+{
+"who": "pluto",
+"say": "Meet Planet Nine. My new best friend.",
+"caps": [
+[
+"MEET PLANET NINE",
+19
+],
+[
+"MY NEW BEST FRIEND",
+21
+]
+],
+"gap": 0.25,
+"sid": 18,
+"pitch": 1.16,
+"speed": 0.95,
+"sfx": "boom",
+"mood": "dark"
+},
+{
+"who": "saturn",
+"say": "He is not even real! Nobody has proof!",
+"caps": [
+[
+"HE IS NOT EVEN REAL!",
+23
+],
+[
+"NOBODY HAS PROOF!",
+20
+]
+],
+"gap": 0.25,
+"sid": 22,
+"pitch": 1.06,
+"speed": 0.98,
+"sfx": "pop",
+"mood": "funny"
+},
+{
+"who": "nine",
+"say": "Then who is pulling the ice worlds out of line?",
+"caps": [
+[
+"THEN WHO IS PULLING",
+22
+],
+[
+"THE ICE WORLDS OUT OF LINE?",
+30
+]
+],
+"gap": 0.3,
+"sid": 17,
+"pitch": 0.72,
+"speed": 0.92,
+"sfx": "heart",
+"mood": "dark"
+},
+{
+"who": "earth",
+"say": "Where have you been all this time?",
+"caps": [
+[
+"WHERE HAVE YOU BEEN",
+22
+],
+[
+"ALL THIS TIME?",
+17
+]
+],
+"gap": 0.2,
+"sid": 3,
+"pitch": 1.0,
+"speed": 0.96,
+"sfx": "",
+"mood": "tense"
+},
+{
+"who": "nine",
+"say": "One trip around the Sun takes me over ten thousand years.",
+"caps": [
+[
+"ONE TRIP AROUND THE SUN",
+26
+],
+[
+"TAKES ME 10,000+ YEARS",
+55
+]
+],
+"gap": 0.3,
+"sid": 17,
+"pitch": 0.72,
+"speed": 0.92,
+"sfx": "boom",
+"mood": "dark"
+},
+{
+"who": "mercury",
+"say": "Mine takes eighty eight days!",
+"caps": [
+[
+"MINE TAKES",
+13
+],
+[
+"88 DAYS!",
+23
+]
+],
+"gap": 0.25,
+"sid": 15,
+"pitch": 1.28,
+"speed": 1.02,
+"sfx": "ding",
+"mood": "funny"
+},
+{
+"who": "pluto",
+"say": "Tonight, we vote again. And someone big is going home.",
+"caps": [
+[
+"TONIGHT, WE VOTE AGAIN",
+25
+],
+[
+"AND SOMEONE BIG IS GOING HOME",
+32
+]
+],
+"gap": 1.3,
+"sid": 18,
+"pitch": 1.16,
+"speed": 0.95,
+"sfx": "thunder",
+"mood": "dark"
+}
+]
+}

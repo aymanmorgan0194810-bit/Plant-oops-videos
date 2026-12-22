@@ -1,0 +1,189 @@
+{
+"title": "Saturn Is Losing Her Rings",
+"lines": [
+{
+"who": "neptune",
+"say": "Saturn, your rings are falling out!",
+"caps": [
+[
+"SATURN, YOUR RINGS",
+21
+],
+[
+"ARE FALLING OUT!",
+19
+]
+],
+"gap": 0.25,
+"sid": 21,
+"pitch": 1.02,
+"speed": 1.02,
+"sfx": "glass",
+"mood": "tense"
+},
+{
+"who": "saturn",
+"say": "Excuse me? My rings are perfect!",
+"caps": [
+[
+"EXCUSE ME?",
+13
+],
+[
+"MY RINGS ARE PERFECT!",
+24
+]
+],
+"gap": 0.2,
+"sid": 22,
+"pitch": 1.06,
+"speed": 0.98,
+"sfx": "gasp",
+"mood": "funny"
+},
+{
+"who": "neptune",
+"say": "Then why is it raining ice on you?",
+"caps": [
+[
+"THEN WHY IS IT",
+17
+],
+[
+"RAINING ICE ON YOU?",
+22
+]
+],
+"gap": 0.25,
+"sid": 21,
+"pitch": 1.02,
+"speed": 1.02,
+"sfx": "glass",
+"mood": "tense"
+},
+{
+"who": "saturn",
+"say": "That is just glitter!",
+"caps": [
+[
+"THAT IS JUST",
+15
+],
+[
+"GLITTER!",
+11
+]
+],
+"gap": 0.2,
+"sid": 22,
+"pitch": 1.06,
+"speed": 0.98,
+"sfx": "ding",
+"mood": "funny"
+},
+{
+"who": "jupiter",
+"say": "It is called ring rain. In three hundred million years, they could be gone.",
+"caps": [
+[
+"IT IS CALLED RING RAIN",
+25
+],
+[
+"IN 300 MILLION YEARS",
+41
+],
+[
+"THEY COULD BE GONE",
+21
+]
+],
+"gap": 0.35,
+"sid": 14,
+"pitch": 0.82,
+"speed": 0.98,
+"sfx": "boom",
+"mood": "sad"
+},
+{
+"who": "saturn",
+"say": "No! Without them, I am just a yellow ball!",
+"caps": [
+[
+"NO! WITHOUT THEM",
+19
+],
+[
+"I AM JUST A YELLOW BALL!",
+27
+]
+],
+"gap": 0.3,
+"sid": 22,
+"pitch": 1.06,
+"speed": 0.98,
+"sfx": "gasp",
+"mood": "sad"
+},
+{
+"who": "uranus",
+"say": "I have rings too. Nobody ever noticed.",
+"caps": [
+[
+"I HAVE RINGS TOO",
+19
+],
+[
+"NOBODY EVER NOTICED",
+22
+]
+],
+"gap": 0.35,
+"sid": 25,
+"pitch": 0.98,
+"speed": 0.96,
+"sfx": "",
+"mood": "sad"
+},
+{
+"who": "saturn",
+"say": "Nobody can know about this.",
+"caps": [
+[
+"NOBODY CAN KNOW",
+18
+],
+[
+"ABOUT THIS",
+13
+]
+],
+"gap": 0.5,
+"sid": 22,
+"pitch": 1.06,
+"speed": 0.98,
+"sfx": "heart",
+"mood": "dark"
+},
+{
+"who": "venus",
+"say": "Too late. I filmed everything.",
+"caps": [
+[
+"TOO LATE.",
+12
+],
+[
+"I FILMED EVERYTHING",
+22
+]
+],
+"gap": 1.3,
+"sid": 2,
+"pitch": 0.95,
+"speed": 0.96,
+"sfx": "thunder",
+"mood": "dark"
+}
+]
+}

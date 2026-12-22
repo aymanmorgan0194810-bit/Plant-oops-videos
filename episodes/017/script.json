@@ -1,0 +1,189 @@
+{
+"title": "The Moon Is Leaving Earth",
+"lines": [
+{
+"who": "moon",
+"say": "Earth, I am leaving you.",
+"caps": [
+[
+"EARTH,",
+9
+],
+[
+"I AM LEAVING YOU",
+19
+]
+],
+"gap": 0.35,
+"sid": 9,
+"pitch": 1.12,
+"speed": 0.95,
+"sfx": "boom",
+"mood": "sad"
+},
+{
+"who": "earth",
+"say": "What? Since when?",
+"caps": [
+[
+"WHAT?",
+8
+],
+[
+"SINCE WHEN?",
+14
+]
+],
+"gap": 0.2,
+"sid": 3,
+"pitch": 1.0,
+"speed": 0.96,
+"sfx": "gasp",
+"mood": "tense"
+},
+{
+"who": "moon",
+"say": "I move away four centimeters every year.",
+"caps": [
+[
+"I MOVE AWAY",
+14
+],
+[
+"4 CENTIMETERS EVERY YEAR",
+33
+]
+],
+"gap": 0.2,
+"sid": 9,
+"pitch": 1.12,
+"speed": 0.95,
+"sfx": "",
+"mood": "sad"
+},
+{
+"who": "neptune",
+"say": "That is how fast fingernails grow!",
+"caps": [
+[
+"THAT IS HOW FAST",
+19
+],
+[
+"FINGERNAILS GROW!",
+20
+]
+],
+"gap": 0.15,
+"sid": 21,
+"pitch": 1.02,
+"speed": 1.02,
+"sfx": "ding",
+"mood": "funny"
+},
+{
+"who": "earth",
+"say": "But who will make my tides?",
+"caps": [
+[
+"BUT WHO WILL",
+15
+],
+[
+"MAKE MY TIDES?",
+17
+]
+],
+"gap": 0.2,
+"sid": 3,
+"pitch": 1.0,
+"speed": 0.96,
+"sfx": "splash",
+"mood": "sad"
+},
+{
+"who": "moon",
+"say": "You will be fine. It will take billions of years.",
+"caps": [
+[
+"YOU WILL BE FINE.",
+20
+],
+[
+"IT WILL TAKE BILLIONS OF YEARS",
+33
+]
+],
+"gap": 0.25,
+"sid": 9,
+"pitch": 1.12,
+"speed": 0.95,
+"sfx": "",
+"mood": "sad"
+},
+{
+"who": "earth",
+"say": "Is there someone else?",
+"caps": [
+[
+"IS THERE",
+11
+],
+[
+"SOMEONE ELSE?",
+16
+]
+],
+"gap": 0.6,
+"sid": 3,
+"pitch": 1.0,
+"speed": 0.96,
+"sfx": "heart",
+"mood": "tense"
+},
+{
+"who": "mars",
+"say": "Hey, Moon. I already have two. There is room for one more.",
+"caps": [
+[
+"HEY, MOON.",
+13
+],
+[
+"I ALREADY HAVE TWO",
+21
+],
+[
+"THERE IS ROOM FOR ONE MORE",
+29
+]
+],
+"gap": 0.4,
+"sid": 13,
+"pitch": 1.02,
+"speed": 1.0,
+"sfx": "thunder",
+"mood": "funny"
+},
+{
+"who": "earth",
+"say": "Mars! You are dead to me!",
+"caps": [
+[
+"MARS!",
+8
+],
+[
+"YOU ARE DEAD TO ME!",
+22
+]
+],
+"gap": 1.3,
+"sid": 3,
+"pitch": 1.0,
+"speed": 0.96,
+"sfx": "boom",
+"mood": "dark"
+}
+]
+}

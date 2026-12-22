@@ -42,7 +42,8 @@ while t<T["end"]:
             if s in(0,3,6,8,11,14):put(m,t,bass(r-(0 if r<47 else 12)+(12 if s==14 else 0)),.3)
         if s in((2,5,7,10,13,15) if not calm else (0,4,6,10,12)):put(m,t,pluck(c[(k*2+k//3)%3]+(12 if calm or s%5==0 else 0)),.2 if not calm else .16)
     t+=B/4;k+=1
-for j,n in enumerate((76,79,84)):put(m,sc[-2]+1.0+j*.11,pluck(n,.7),.22)
+if not globals().get('NOTAIL'):
+  for j,n in enumerate((76,79,84)):put(m,sc[-2]+1.0+j*.11,pluck(n,.7),.22)
 e=filt(abs(v),6);duck=1-.5*np.clip(e/.09,0,1)
 x=v+m*.42*duck+fx*.8*(1-.25*np.clip(e/.09,0,1));L=x+.0*x
 d=int(.011*S);w=m*.42*duck;R=x-w*.35+np.r_[np.zeros(d),w[:-d]]*.35

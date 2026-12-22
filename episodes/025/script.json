@@ -1,0 +1,185 @@
+{
+"title": "Pluto's Final Choice",
+"lines": [
+{
+"who": "nine",
+"say": "Eight votes. The Sun must leave the island.",
+"caps": [
+[
+"EIGHT VOTES",
+14
+],
+[
+"THE SUN MUST LEAVE THE ISLAND",
+32
+]
+],
+"gap": 0.3,
+"sid": 17,
+"pitch": 0.72,
+"speed": 0.92,
+"sfx": "boom",
+"mood": "dark"
+},
+{
+"who": "sun",
+"say": "Fine. But I am taking my light with me.",
+"caps": [
+[
+"FINE. BUT I AM TAKING",
+24
+],
+[
+"MY LIGHT WITH ME",
+19
+]
+],
+"gap": 0.6,
+"sid": 17,
+"pitch": 0.96,
+"speed": 0.98,
+"sfx": "thunder",
+"mood": "dark"
+},
+{
+"who": "earth",
+"say": "It is so dark. I am freezing!",
+"caps": [
+[
+"IT IS SO DARK",
+16
+],
+[
+"I AM FREEZING!",
+17
+]
+],
+"gap": 0.25,
+"sid": 3,
+"pitch": 1.0,
+"speed": 0.96,
+"sfx": "gasp",
+"mood": "sad"
+},
+{
+"who": "pluto",
+"say": "Welcome to my life.",
+"caps": [
+[
+"WELCOME",
+10
+],
+[
+"TO MY LIFE",
+13
+]
+],
+"gap": 0.4,
+"sid": 18,
+"pitch": 1.16,
+"speed": 0.95,
+"sfx": "ding",
+"mood": "funny"
+},
+{
+"who": "earth",
+"say": "Pluto, please. Your vote can bring him back.",
+"caps": [
+[
+"PLUTO, PLEASE.",
+17
+],
+[
+"YOUR VOTE CAN BRING HIM BACK",
+31
+]
+],
+"gap": 0.4,
+"sid": 3,
+"pitch": 1.0,
+"speed": 0.96,
+"sfx": "heart",
+"mood": "sad"
+},
+{
+"who": "pluto",
+"say": "You kicked me out. But you are still my family.",
+"caps": [
+[
+"YOU KICKED ME OUT",
+20
+],
+[
+"BUT YOU ARE STILL MY FAMILY",
+30
+]
+],
+"gap": 0.5,
+"sid": 18,
+"pitch": 1.16,
+"speed": 0.95,
+"sfx": "rise",
+"mood": "sad"
+},
+{
+"who": "sun",
+"say": "Pluto, you can be a planet again.",
+"caps": [
+[
+"PLUTO, YOU CAN BE",
+20
+],
+[
+"A PLANET AGAIN",
+17
+]
+],
+"gap": 0.3,
+"sid": 17,
+"pitch": 0.96,
+"speed": 0.98,
+"sfx": "ding",
+"mood": "happy"
+},
+{
+"who": "pluto",
+"say": "No, thanks. I am king of the dwarf planets!",
+"caps": [
+[
+"NO, THANKS. I AM KING",
+24
+],
+[
+"OF THE DWARF PLANETS!",
+24
+]
+],
+"gap": 0.45,
+"sid": 18,
+"pitch": 1.16,
+"speed": 0.95,
+"sfx": "rise",
+"mood": "happy"
+},
+{
+"who": "hole",
+"say": "Is there room for one more?",
+"caps": [
+[
+"IS THERE ROOM",
+16
+],
+[
+"FOR ONE MORE?",
+16
+]
+],
+"gap": 1.5,
+"sid": 17,
+"pitch": 0.74,
+"speed": 0.9,
+"sfx": "thunder",
+"mood": "dark"
+}
+]
+}

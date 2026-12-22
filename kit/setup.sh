@@ -14,3 +14,6 @@ grep -q "^earth's " $X || echo "earth's ˈ ɜ ɹ θ s" >> $X
 grep -q "^delivered " $X || echo "delivered d ə l ˈ ɪ v ə ɹ d" >> $X
 grep -q "^degrees " $X || echo "degrees d ə ɡ ɹ ˈ i z" >> $X
 grep -q "^kilometers " $X || echo "kilometers k ə l ˈ ɑ m ə ɾ ə ɹ z" >> $X
+# Planet Island
+w(){ grep -q "^$1 " $X || echo "$1 $2" >> $X; }
+w lived "l ˈ ɪ v d"; w voted "v ˈ O ɾ ᵻ d"; w centimeters "s ˈ ɛ n t ə m ˌ i ɾ ə ɹ z"; w noticed "n ˈ O ɾ ə s t"; w questions "k w ˈ ɛ s ʧ ə n z"; w "sun's" "s ˈ ʌ n z"; w planets "p l ˈ æ n ə t s"

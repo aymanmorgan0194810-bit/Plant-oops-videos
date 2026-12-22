@@ -4,8 +4,14 @@ This section wins over everything below it where they differ.
 ## 1. 23 to 29 Dec: upload the 7 pizza episodes that are READY
 009 Mercury (23 Dec) - 010 Mars (24) - 011 Jupiter (Fri 25, 23:00) - 012 Saturn (26) - 013 Uranus (27) - 014 Neptune (28) - 015 Pluto (29). They were made and checked on 23 Dec, and Ayman has the files. Do NOT make them again. Each day: take the first row in LOG.md that says READY, NOT UPLOADED; check that the channel does not have it; upload the mp4 in the repo root with the text in `episodes/NNN/upload.md`; put the id and date in LOG.md. Windsor allows 1 YouTube upload a day (resets 10:00 Cairo). If a day was missed, the others move back by a day, and so does the plan.
 
-## 2. From 30 Dec: PLAN_23.md
-Episodes 016 to 038, one new 3D episode a day. Read PLAN_23.md for the day's topic, the formats, the rules and the review dates. Quality bar: 009 to 015 (look at 012 and 014 first).
+## 2. 30 Dec to 8 Jan: PLANET ISLAND season 1, READY
+016 to 025 (files Planet_Island_01 to 10) were made and checked on 23 Dec. Same rule: upload the first READY row of LOG.md, in order, never two on one day, do not make them again. The order matters: it is one story.
+
+## 3. From 9 Jan: PLAN_23.md
+Episodes 026 to 038, one new episode a day. Quality bar: 016 to 025.
+
+### Planet Island: how an episode is built
+`kit/island.js` holds the island, the confession booth, 17 characters (sun, pluto, mercury, venus, earth, moon, mars, jupiter, saturn, uranus, neptune, nine, eris, ceres, makemake, haumea, hole), moods (happy smug angry shock sad cry sus dark scared), arm poses, props and shots (solo, duo, tower, boss, group; sets isle, night, booth, space, dark). An episode is only `script.json` (who, say, caps, gap, sid, pitch, speed, sfx, mood) and a list of shots in `scene3d.js`: copy 021 or 025. `cues.py` is one line: `exec(open('kit/drama.py').read())`. Lips move by themselves with the voice. Voices per character: see any script.json; keep them the same.
 
 ## How (3D)
 1. `bash kit/setup.sh`. New folder episodes/NNN with `script.json`, `cues.py`, `scene3d.js`.
