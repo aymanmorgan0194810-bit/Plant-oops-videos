@@ -1,0 +1,106 @@
+{
+"title": "I Delivered A Pizza To Mercury",
+"lines": [
+{
+"say": "This pizza was delivered to Mercury.",
+"caps": [
+[
+"THIS PIZZA WAS",
+12
+],
+[
+"DELIVERED TO MERCURY",
+20
+]
+],
+"gap": 0.12,
+"speed": 1.08
+},
+{
+"say": "In the day, it is four hundred thirty degrees.",
+"caps": [
+[
+"IN THE DAY, IT IS",
+12
+],
+[
+"430 DEGREES!",
+24
+]
+],
+"gap": 0.1,
+"speed": 1.12
+},
+{
+"say": "At night, it drops to minus one hundred eighty!",
+"caps": [
+[
+"AT NIGHT, IT DROPS TO",
+16
+],
+[
+"MINUS 180!",
+22
+]
+],
+"gap": 0.1,
+"speed": 1.12
+},
+{
+"say": "There is almost no air to hold the heat.",
+"caps": [
+[
+"THERE IS ALMOST NO AIR",
+18
+],
+[
+"TO HOLD THE HEAT",
+14
+]
+],
+"gap": 0.12,
+"speed": 1.12
+},
+{
+"say": "So he parked right in the middle!",
+"caps": [
+[
+"SO HE PARKED",
+10
+],
+[
+"RIGHT IN THE MIDDLE!",
+16
+]
+],
+"gap": 0.35,
+"speed": 1.08
+},
+{
+"say": "Half burnt. Half frozen.",
+"caps": [
+[
+"HALF BURNT.",
+10
+],
+[
+"HALF FROZEN.",
+12
+]
+],
+"gap": 0.25,
+"speed": 1.0
+},
+{
+"say": "One star. Oops!",
+"caps": [
+[
+"ONE STAR",
+9
+]
+],
+"gap": 0.75,
+"speed": 1.0
+}
+]
+}

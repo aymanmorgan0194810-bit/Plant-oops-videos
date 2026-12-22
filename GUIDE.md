@@ -1,34 +1,19 @@
-# CURRENT SERIES: "Pizza to every planet" (agreed with Ayman on 22 Dec 2026)
+# CURRENT SERIES (updated 23 Dec 2026 with Ayman)
 This section wins over everything below it where they differ.
 
-The red delivery guy takes a pizza to a different world in each episode, and a REAL fact of that world ruins it. 008 (Venus) is the quality bar: watch its frames first. Real-looking 3D light and shadow, cute characters.
+## 1. 23 to 29 Dec: upload the 7 pizza episodes that are READY
+009 Mercury (23 Dec) - 010 Mars (24) - 011 Jupiter (Fri 25, 23:00) - 012 Saturn (26) - 013 Uranus (27) - 014 Neptune (28) - 015 Pluto (29). They were made and checked on 23 Dec, and Ayman has the files. Do NOT make them again. Each day: take the first row in LOG.md that says READY, NOT UPLOADED; check that the channel does not have it; upload the mp4 in the repo root with the text in `episodes/NNN/upload.md`; put the id and date in LOG.md. Windsor allows 1 YouTube upload a day (resets 10:00 Cairo). If a day was missed, the others move back by a day, and so does the plan.
 
-## Order, one a day
-008 Venus (video finished; see UPLOAD FIRST) - 009 Mercury - 010 Mars - 011 Jupiter - 012 Saturn - 013 Uranus - 014 Neptune - 015 Pluto. After 015 stop the series and compare (see below).
-
-UPLOAD FIRST: while the 008 row in LOG.md says NOT UPLOADED, that day's episode IS 008. Do not make a new one: check that the channel does not have it yet, then upload `Planet_Oops_08_Pizza_To_Venus.mp4` as it is, with the title and description in `episodes/008/upload.md`, for 22:00 Cairo that day, put its id and date in LOG.md, and send Ayman the mp4 and the TikTok caption from that same file. Windsor allows 1 YouTube upload a day (resets at midnight Pacific, 10:00 Cairo), so never use the day's upload for anything else.
-
-## Every episode has
-1. Frame 1 = the ruined pizza at the customer's door, big and clear with the sound off, the guy shocked. The line: "This pizza was delivered to ...".
-2. Then how it happened: 2 or 3 real facts of that world, each one a visible event, not a label. 14 to 20 seconds.
-3. A short happy moment, or hope, just before the disaster.
-4. A new local customer with a funny look that fits the world, a phone with ONE STAR and a review of 1 to 3 words, a new joke every time ("Too crispy" is used).
-5. "Oops!", and the last frame matches frame 1, so it loops.
-New sets, colours, customer, camera moves and jokes each time. Reuse only the guy, the cap, the box, the scooter and the review. If two episodes could be swapped without anyone noticing, make it again.
-Other channels have made pizza-in-space videos: do not copy them. Our edge is the character, the joke and the picture.
-
-## Facts
-Confirm each number in 2 good sources (NASA first). Gas giants have no ground: he falls, he never lands. Say "about" or "could" where it is due. A cartoon guy may survive; the science around him must be right.
+## 2. From 30 Dec: PLAN_23.md
+Episodes 016 to 038, one new 3D episode a day. Read PLAN_23.md for the day's topic, the formats, the rules and the review dates. Quality bar: 009 to 015 (look at 012 and 014 first).
 
 ## How (3D)
-1. `bash kit/setup.sh`, copy `episodes/008` to the next number, rewrite `script.json`, `scene3d.js`, `cues.py`.
-2. `python3 kit/voice.py episodes/NNN`: HEARD must match SAID. For "OOV word skipped", add the word's sounds to `kit/setup.sh`, spelled like its stem in the lexicon.
-3. `python3 kit/film3d.py NNN still`, LOOK at `out/sheet.jpg`: both faces visible, no caption over a face, no counter over the action, smoke soft, colours not muddy. Fix and look again.
-4. `python3 kit/mix.py episodes/NNN`, `python3 kit/film3d.py NNN video`, look at frames of `out/final.mp4`.
-5. Use no planet photo textures unless the licence is known (NASA, or CC BY with credit in the description).
-
-## After 015
-In LOG.md compare 008 to 015 with 001 to 007: median views, average viewed, "stayed to watch" (43% before the series, from Ayman's screenshot of 19 Dec). A hit = 3 times the channel's median. Tell Ayman plainly if it did not work, and propose the next step. Until he answers, go on with new worlds (the Moon, Titan, Io, the Sun).
+1. `bash kit/setup.sh`. New folder episodes/NNN with `script.json`, `cues.py`, `scene3d.js`.
+2. `scene3d.js` imports from `kit/world3d.js`: the guy (G, gE eyes, gM mouth, lA rA arms), pizza (pz, mkPizza, looks good/burnt/frozen/sandy/stinky), box (Z, lid), scooter (V, ride()), clouds, platform, terrain, smoke, sparkle, review(), thermo(), badge(), door() with doorCam() for frame 1 and finale() for the last shot, start(). Read 009 to 015 for examples. Not every episode needs the door, the scooter or the review: the other formats need their own shape. 008 is older and does not use it.
+3. `python3 kit/voice.py episodes/NNN`: HEARD must match SAID. For "OOV word skipped", add the word's sounds to `kit/setup.sh`.
+4. `python3 kit/film3d.py NNN still`, LOOK at `out/sheet.jpg`: faces visible, no text over a face, nothing cut off, colours not muddy. Fix and look again.
+5. `cues.py` starts with `exec(open('kit/sfx3d.py').read())`, and sets BPM and KEY. `python3 kit/mix.py episodes/NNN`, `python3 kit/film3d.py NNN video` (about 4 minutes), look at frames of `out/final.mp4`.
+6. No planet photo textures unless the licence is known. A cartoon guy may survive; the science around him must be right. Say "about" or "could" where it is due.
 
 ---
 

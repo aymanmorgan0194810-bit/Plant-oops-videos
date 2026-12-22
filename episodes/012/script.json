@@ -1,0 +1,98 @@
+{
+"title": "I Delivered A Pizza To Saturn",
+"lines": [
+{
+"say": "This pizza was delivered to Saturn.",
+"caps": [
+[
+"THIS PIZZA WAS",
+12
+],
+[
+"DELIVERED TO SATURN",
+19
+]
+],
+"gap": 0.12,
+"speed": 1.08
+},
+{
+"say": "From far away, the rings look like a smooth road.",
+"caps": [
+[
+"FROM FAR AWAY, THE RINGS",
+19
+],
+[
+"LOOK LIKE A SMOOTH ROAD",
+19
+]
+],
+"gap": 0.1,
+"speed": 1.12
+},
+{
+"say": "But they are billions of chunks of ice.",
+"caps": [
+[
+"BUT THEY ARE BILLIONS",
+18
+],
+[
+"OF CHUNKS OF ICE",
+14
+]
+],
+"gap": 0.1,
+"speed": 1.1
+},
+{
+"say": "Some are as big as a house!",
+"caps": [
+[
+"SOME ARE AS BIG",
+12
+],
+[
+"AS A HOUSE!",
+10
+]
+],
+"gap": 0.15,
+"speed": 1.08
+},
+{
+"say": "He dodged that one!",
+"caps": [
+[
+"HE DODGED THAT ONE!",
+16
+]
+],
+"gap": 0.25,
+"speed": 1.05
+},
+{
+"say": "But not the small ones.",
+"caps": [
+[
+"BUT NOT THE SMALL ONES",
+18
+]
+],
+"gap": 0.6,
+"speed": 1.05
+},
+{
+"say": "One star. Oops!",
+"caps": [
+[
+"ONE STAR",
+9
+]
+],
+"gap": 0.75,
+"speed": 1.0
+}
+]
+}

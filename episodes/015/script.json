@@ -1,0 +1,95 @@
+{
+"title": "I Delivered A Pizza To Pluto",
+"lines": [
+{
+"say": "This pizza was delivered to Pluto.",
+"caps": [
+[
+"THIS PIZZA WAS",
+12
+],
+[
+"DELIVERED TO PLUTO",
+18
+]
+],
+"gap": 0.12,
+"speed": 1.08
+},
+{
+"say": "Pluto is so far, a real spacecraft needed nine and a half years.",
+"caps": [
+[
+"PLUTO IS SO FAR",
+13
+],
+[
+"A REAL SPACECRAFT NEEDED",
+20
+],
+[
+"9 AND A HALF YEARS",
+18
+]
+],
+"gap": 0.12,
+"speed": 1.12
+},
+{
+"say": "And it is about minus two hundred thirty degrees there.",
+"caps": [
+[
+"AND IT IS ABOUT",
+12
+],
+[
+"MINUS 230 DEGREES",
+30
+]
+],
+"gap": 0.12,
+"speed": 1.12
+},
+{
+"say": "But the pizza still looked perfect!",
+"caps": [
+[
+"BUT THE PIZZA",
+11
+],
+[
+"STILL LOOKED PERFECT!",
+18
+]
+],
+"gap": 0.2,
+"speed": 1.08
+},
+{
+"say": "Then he tried to cut a slice.",
+"caps": [
+[
+"THEN HE TRIED",
+11
+],
+[
+"TO CUT A SLICE",
+12
+]
+],
+"gap": 0.75,
+"speed": 1.06
+},
+{
+"say": "One star. Oops!",
+"caps": [
+[
+"ONE STAR",
+9
+]
+],
+"gap": 0.75,
+"speed": 1.0
+}
+]
+}

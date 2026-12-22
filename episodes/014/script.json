@@ -1,0 +1,102 @@
+{
+"title": "I Delivered A Pizza To Neptune",
+"lines": [
+{
+"say": "This pizza was delivered to Neptune.",
+"caps": [
+[
+"THIS PIZZA WAS",
+12
+],
+[
+"DELIVERED TO NEPTUNE",
+20
+]
+],
+"gap": 0.12,
+"speed": 1.08
+},
+{
+"say": "Neptune has the fastest winds of any planet.",
+"caps": [
+[
+"NEPTUNE HAS THE",
+13
+],
+[
+"FASTEST WINDS OF ANY PLANET",
+24
+]
+],
+"gap": 0.1,
+"speed": 1.12
+},
+{
+"say": "They can hit two thousand kilometers an hour!",
+"caps": [
+[
+"THEY CAN HIT",
+9
+],
+[
+"2,000 KM AN HOUR!",
+29
+]
+],
+"gap": 0.1,
+"speed": 1.12
+},
+{
+"say": "That is faster than sound on Earth.",
+"caps": [
+[
+"THAT IS FASTER THAN",
+16
+],
+[
+"SOUND ON EARTH",
+13
+]
+],
+"gap": 0.12,
+"speed": 1.1
+},
+{
+"say": "So he held the box really, really tight.",
+"caps": [
+[
+"SO HE HELD THE BOX",
+14
+],
+[
+"REALLY, REALLY TIGHT",
+18
+]
+],
+"gap": 0.25,
+"speed": 1.04
+},
+{
+"say": "But nobody held the lid.",
+"caps": [
+[
+"BUT NOBODY HELD THE LID",
+19
+]
+],
+"gap": 0.65,
+"speed": 1.04
+},
+{
+"say": "One star. Oops!",
+"caps": [
+[
+"ONE STAR",
+9
+]
+],
+"gap": 0.75,
+"speed": 1.0
+}
+]
+}

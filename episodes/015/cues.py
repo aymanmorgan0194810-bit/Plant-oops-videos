@@ -1,0 +1,10 @@
+exec(open('kit/sfx3d.py').read());BPM=118;KEY=-4
+h=sc[4]+.52*D(4);on=lambda t:not(h-.08<=t<sc[5]+.3)
+put(fx,.02,boom(),.14)
+for j in range(5):put(fx,.1+j*.12,ding(1600+j*210),.07)
+put(fx,sc[1],motor(D(1)),.14);put(fx,sc[1],noise_sweep(D(1),500,1700,.6),.2)
+for j in range(19):put(fx,sc[1]+.22*D(1)+j*.68*D(1)/19,pop(1300 if j%2 else 1050),.09)
+put(fx,sc[2]+.35,boom(),.3);put(fx,sc[2],wind(D(2),500,1200),.25)
+for j in range(6):put(fx,sc[2]+.5+j*.16,ding(1700+j*160),.06)
+put(fx,sc[3]+.3,ding(),.22);put(fx,sc[4]+.15,slide(300,760,.6),.08);put(fx,h,clang(),.75);put(fx,h,boom(),.3);put(fx,h+.3,clang(),.16)
+ending(5,.02)

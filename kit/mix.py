@@ -30,11 +30,11 @@ def spring():t=tt(.55);return np.sin(2*np.pi*(260*t+16*np.sin(2*np.pi*13*t)*np.e
 
 calm_scene=None
 exec(open(EP+'/cues.py').read())
-B=60/124;CH=[(45,(69,72,76)),(41,(69,72,77)),(48,(67,72,76)),(43,(67,71,74))]
+B=60/globals().get('BPM',124);KEY=globals().get('KEY',0);CH=[(45,(69,72,76)),(41,(69,72,77)),(48,(67,72,76)),(43,(67,71,74))]
 k=0;t=0
 while t<T["end"]:
     if on(t):
-        calm=calm_scene is not None and sc[calm_scene]<=t<sc[calm_scene+1];r,c=CH[(k//16)%4];s=k%16
+        calm=calm_scene is not None and sc[calm_scene]<=t<sc[calm_scene+1];r,c=CH[(k//16+globals().get('ROT',0))%4];r,c=r+KEY,tuple(q+KEY for q in c);s=k%16
         if not calm:
             if s%4==0:put(m,t,kick(),.5)
             if s%8==4:put(m,t,clap(),.16)

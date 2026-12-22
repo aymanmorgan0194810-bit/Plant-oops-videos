@@ -1,0 +1,95 @@
+{
+"title": "I Delivered A Pizza To Uranus",
+"lines": [
+{
+"say": "This pizza was delivered to Uranus.",
+"caps": [
+[
+"THIS PIZZA WAS",
+12
+],
+[
+"DELIVERED TO URANUS",
+19
+]
+],
+"gap": 0.12,
+"speed": 1.08
+},
+{
+"say": "This planet spins on its side, like a rolling ball.",
+"caps": [
+[
+"THIS PLANET SPINS ON ITS SIDE",
+22
+],
+[
+"LIKE A ROLLING BALL",
+16
+]
+],
+"gap": 0.1,
+"speed": 1.12
+},
+{
+"say": "It can drop to minus two hundred twenty four degrees.",
+"caps": [
+[
+"IT CAN DROP TO",
+11
+],
+[
+"MINUS 224 DEGREES",
+32
+]
+],
+"gap": 0.12,
+"speed": 1.12
+},
+{
+"say": "But the pizza was safe in the box!",
+"caps": [
+[
+"BUT THE PIZZA WAS SAFE",
+18
+],
+[
+"IN THE BOX!",
+9
+]
+],
+"gap": 0.2,
+"speed": 1.08
+},
+{
+"say": "Then he hit the clouds. They smell like rotten eggs.",
+"caps": [
+[
+"THEN HE HIT THE CLOUDS",
+18
+],
+[
+"THEY SMELL LIKE",
+12
+],
+[
+"ROTTEN EGGS",
+12
+]
+],
+"gap": 0.45,
+"speed": 1.08
+},
+{
+"say": "One star. Oops!",
+"caps": [
+[
+"ONE STAR",
+9
+]
+],
+"gap": 0.75,
+"speed": 1.0
+}
+]
+}
