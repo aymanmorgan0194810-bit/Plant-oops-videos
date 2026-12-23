@@ -1,0 +1,141 @@
+{
+ "title": "Can You Sneeze Your Eyes Out?",
+ "lines": [
+  {
+   "say": "Can you sneeze your eyes out?",
+   "caps": [
+    [
+     "CAN YOU SNEEZE",
+     17
+    ],
+    [
+     "YOUR EYES OUT?",
+     17
+    ]
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "sfx": "pop",
+   "mood": "funny"
+  },
+  {
+   "say": "Your eyes shut when you sneeze. It is a reflex.",
+   "caps": [
+    [
+     "YOUR EYES SHUT WHEN YOU SNEEZE",
+     33
+    ],
+    [
+     "IT IS A REFLEX",
+     17
+    ]
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "sfx": "",
+   "mood": "tense"
+  },
+  {
+   "say": "But what if you keep them open?",
+   "caps": [
+    [
+     "BUT WHAT IF YOU",
+     18
+    ],
+    [
+     "KEEP THEM OPEN?",
+     18
+    ]
+   ],
+   "gap": 0.5,
+   "speed": 1.08,
+   "sfx": "heart",
+   "mood": "tense"
+  },
+  {
+   "say": "The air blasts out of your nose and mouth.",
+   "caps": [
+    [
+     "THE AIR BLASTS OUT",
+     21
+    ],
+    [
+     "OF YOUR NOSE AND MOUTH",
+     25
+    ]
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "sfx": "whoosh",
+   "mood": "tense"
+  },
+  {
+   "say": "But it cannot push your eyes out.",
+   "caps": [
+    [
+     "BUT IT CANNOT PUSH",
+     21
+    ],
+    [
+     "YOUR EYES OUT",
+     16
+    ]
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "sfx": "boom",
+   "mood": "funny"
+  },
+  {
+   "say": "Six strong muscles hold each eye in place.",
+   "caps": [
+    [
+     "SIX STRONG MUSCLES",
+     21
+    ],
+    [
+     "HOLD EACH EYE IN PLACE",
+     25
+    ]
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "sfx": "",
+   "mood": "funny"
+  },
+  {
+   "say": "So your eyes stay in.",
+   "caps": [
+    [
+     "SO YOUR EYES",
+     15
+    ],
+    [
+     "STAY IN",
+     10
+    ]
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "sfx": "ding",
+   "mood": "happy"
+  },
+  {
+   "say": "But the snot goes everywhere.",
+   "caps": [
+    [
+     "BUT THE SNOT",
+     15
+    ],
+    [
+     "GOES EVERYWHERE",
+     18
+    ]
+   ],
+   "gap": 1.3,
+   "speed": 1.08,
+   "sfx": "",
+   "mood": "funny"
+  }
+ ]
+}

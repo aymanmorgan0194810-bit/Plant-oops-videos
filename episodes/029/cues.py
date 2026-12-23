@@ -1,0 +1,7 @@
+exec(open('kit/drama.py').read())
+for j in range(2):put(fx,sc[0]+.05+j*.48,heart(),.9)
+t_=tt(1.6);put(fx,sc[0]+.95,np.sin(2*np.pi*880*t_)*env(len(t_),20,120),.13)
+put(fx,sc[5]+.8,boom(),.7);put(fx,sc[5]+.8,dun(),.5)
+n_=int((sc[7]-sc[6]-.3)/.546)
+for j in range(n_):put(fx,sc[6]+.2+j*.546,heart(),.85)
+for j in range(5):put(fx,sc[7]+.2+j*.77,heart(),.7);put(fx,sc[7]+.2+j*.77,ding(),.05)

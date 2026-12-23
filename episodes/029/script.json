@@ -1,0 +1,157 @@
+{
+ "title": "What If Your Heart Stopped For 10 Seconds?",
+ "lines": [
+  {
+   "say": "This heart just stopped beating.",
+   "caps": [
+    [
+     "THIS HEART JUST",
+     18
+    ],
+    [
+     "STOPPED BEATING",
+     18
+    ]
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "sfx": "boom",
+   "mood": "dark"
+  },
+  {
+   "say": "One second. You feel nothing.",
+   "caps": [
+    [
+     "1 SECOND",
+     16
+    ],
+    [
+     "YOU FEEL NOTHING",
+     19
+    ]
+   ],
+   "gap": 0.25,
+   "speed": 1.08,
+   "sfx": "heart",
+   "mood": "tense"
+  },
+  {
+   "say": "Three seconds. No fresh blood reaches your brain.",
+   "caps": [
+    [
+     "3 SECONDS",
+     17
+    ],
+    [
+     "NO FRESH BLOOD",
+     17
+    ],
+    [
+     "REACHES YOUR BRAIN",
+     21
+    ]
+   ],
+   "gap": 0.25,
+   "speed": 1.08,
+   "sfx": "",
+   "mood": "dark"
+  },
+  {
+   "say": "Your brain has only a few seconds of oxygen left.",
+   "caps": [
+    [
+     "YOUR BRAIN HAS ONLY",
+     22
+    ],
+    [
+     "A FEW SECONDS OF OXYGEN LEFT",
+     31
+    ]
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "sfx": "heart",
+   "mood": "tense"
+  },
+  {
+   "say": "Eight seconds. Everything starts to go dark.",
+   "caps": [
+    [
+     "8 SECONDS",
+     17
+    ],
+    [
+     "EVERYTHING STARTS",
+     20
+    ],
+    [
+     "TO GO DARK",
+     13
+    ]
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "sfx": "whoosh",
+   "mood": "dark"
+  },
+  {
+   "say": "About ten seconds, and you are on the floor.",
+   "caps": [
+    [
+     "ABOUT 10 SECONDS",
+     29
+    ],
+    [
+     "AND YOU ARE",
+     14
+    ],
+    [
+     "ON THE FLOOR",
+     15
+    ]
+   ],
+   "gap": 0.45,
+   "speed": 1.08,
+   "sfx": "",
+   "mood": "dark"
+  },
+  {
+   "say": "But if someone pushes hard on your chest, the blood moves again.",
+   "caps": [
+    [
+     "BUT IF SOMEONE PUSHES HARD",
+     29
+    ],
+    [
+     "ON YOUR CHEST",
+     16
+    ],
+    [
+     "THE BLOOD MOVES AGAIN",
+     24
+    ]
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "sfx": "heart",
+   "mood": "tense"
+  },
+  {
+   "say": "So learn C P R. You could save a life.",
+   "caps": [
+    [
+     "SO LEARN CPR",
+     15
+    ],
+    [
+     "YOU COULD SAVE A LIFE",
+     24
+    ]
+   ],
+   "gap": 1.1,
+   "speed": 1.08,
+   "sfx": "ding",
+   "mood": "happy"
+  }
+ ]
+}

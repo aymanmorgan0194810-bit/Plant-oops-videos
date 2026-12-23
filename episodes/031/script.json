@@ -1,0 +1,145 @@
+{
+ "title": "What Is Brain Freeze?",
+ "lines": [
+  {
+   "say": "This is what brain freeze feels like.",
+   "caps": [
+    [
+     "THIS IS WHAT",
+     15
+    ],
+    [
+     "BRAIN FREEZE FEELS LIKE",
+     26
+    ]
+   ],
+   "gap": 0.25,
+   "speed": 1.08,
+   "sfx": "glass",
+   "mood": "tense"
+  },
+  {
+   "say": "You eat your ice cream way too fast.",
+   "caps": [
+    [
+     "YOU EAT YOUR ICE CREAM",
+     25
+    ],
+    [
+     "WAY TOO FAST",
+     15
+    ]
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "sfx": "pop",
+   "mood": "funny"
+  },
+  {
+   "say": "The roof of your mouth gets super cold.",
+   "caps": [
+    [
+     "THE ROOF OF YOUR MOUTH",
+     25
+    ],
+    [
+     "GETS SUPER COLD",
+     18
+    ]
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "sfx": "glass",
+   "mood": "tense"
+  },
+  {
+   "say": "The blood vessels there shrink, then suddenly swell.",
+   "caps": [
+    [
+     "THE BLOOD VESSELS SHRINK",
+     27
+    ],
+    [
+     "THEN SUDDENLY SWELL",
+     22
+    ]
+   ],
+   "gap": 0.45,
+   "speed": 1.08,
+   "sfx": "whoosh",
+   "mood": "tense"
+  },
+  {
+   "say": "A nerve screams pain to your brain.",
+   "caps": [
+    [
+     "A NERVE SCREAMS PAIN",
+     23
+    ],
+    [
+     "TO YOUR BRAIN",
+     16
+    ]
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "sfx": "thunder",
+   "mood": "dark"
+  },
+  {
+   "say": "But your brain gets the address wrong, and you feel it in your forehead.",
+   "caps": [
+    [
+     "BUT YOUR BRAIN GETS",
+     22
+    ],
+    [
+     "THE ADDRESS WRONG",
+     20
+    ],
+    [
+     "YOU FEEL IT IN YOUR FOREHEAD",
+     31
+    ]
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "sfx": "boom",
+   "mood": "funny"
+  },
+  {
+   "say": "Your brain never really freezes.",
+   "caps": [
+    [
+     "YOUR BRAIN NEVER",
+     19
+    ],
+    [
+     "REALLY FREEZES",
+     17
+    ]
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "sfx": "ding",
+   "mood": "funny"
+  },
+  {
+   "say": "Push your tongue up there. It warms up fast.",
+   "caps": [
+    [
+     "PUSH YOUR TONGUE UP THERE",
+     28
+    ],
+    [
+     "IT WARMS UP FAST",
+     19
+    ]
+   ],
+   "gap": 1.1,
+   "speed": 1.08,
+   "sfx": "ding",
+   "mood": "happy"
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "title": "Is Cracking Your Knuckles Bad?",
+ "lines": [
+  {
+   "say": "Crack! What was that sound?",
+   "caps": [
+    [
+     "CRACK!",
+     9
+    ],
+    [
+     "WHAT WAS THAT SOUND?",
+     23
+    ]
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "sfx": "",
+   "mood": "funny"
+  },
+  {
+   "say": "Your joints are filled with slippery fluid.",
+   "caps": [
+    [
+     "YOUR JOINTS ARE FILLED",
+     25
+    ],
+    [
+     "WITH SLIPPERY FLUID",
+     22
+    ]
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "sfx": "splash",
+   "mood": "tense"
+  },
+  {
+   "say": "Pull hard, and a gas bubble appears inside. Crack!",
+   "caps": [
+    [
+     "PULL HARD, AND A GAS BUBBLE",
+     30
+    ],
+    [
+     "APPEARS INSIDE",
+     17
+    ],
+    [
+     "CRACK!",
+     9
+    ]
+   ],
+   "gap": 0.45,
+   "speed": 1.08,
+   "sfx": "",
+   "mood": "tense"
+  },
+  {
+   "say": "So does it ruin your hands?",
+   "caps": [
+    [
+     "SO DOES IT",
+     13
+    ],
+    [
+     "RUIN YOUR HANDS?",
+     19
+    ]
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "sfx": "heart",
+   "mood": "dark"
+  },
+  {
+   "say": "One doctor cracked only his left hand, every day, for fifty years.",
+   "caps": [
+    [
+     "ONE DOCTOR CRACKED ONLY",
+     26
+    ],
+    [
+     "HIS LEFT HAND",
+     16
+    ],
+    [
+     "EVERY DAY FOR 50 YEARS",
+     35
+    ]
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "sfx": "",
+   "mood": "funny"
+  },
+  {
+   "say": "Then he checked both hands.",
+   "caps": [
+    [
+     "THEN HE CHECKED",
+     18
+    ],
+    [
+     "BOTH HANDS",
+     13
+    ]
+   ],
+   "gap": 0.5,
+   "speed": 1.08,
+   "sfx": "heart",
+   "mood": "tense"
+  },
+  {
+   "say": "No arthritis. In either one.",
+   "caps": [
+    [
+     "NO ARTHRITIS",
+     15
+    ],
+    [
+     "IN EITHER ONE",
+     16
+    ]
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "sfx": "ding",
+   "mood": "happy"
+  },
+  {
+   "say": "Sorry, mom.",
+   "caps": [
+    [
+     "SORRY, MOM",
+     13
+    ]
+   ],
+   "gap": 1.3,
+   "speed": 1.08,
+   "sfx": "",
+   "mood": "funny"
+  }
+ ]
+}

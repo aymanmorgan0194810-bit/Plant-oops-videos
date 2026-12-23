@@ -1,17 +1,21 @@
 # CURRENT SERIES (updated 23 Dec 2026 with Ayman)
 This section wins over everything below it where they differ.
 
-PLANET ISLAND IS ON HOLD (23 Dec 2026): Ayman watched it and does not like it. Never upload 016 to 025, and do not make season 2 or anything else with that cast, unless he says so. The pizza episodes 009 to 015 go on as planned. If no new series has been agreed in this file by 30 Dec, make and upload nothing: do the numbers and the comments, and ask him.
+PLANET ISLAND IS ON HOLD (23 Dec 2026): Ayman watched it and does not like it. Never upload 016 to 025, and do not make season 2 or anything else with that cast, unless he says so. The pizza episodes 009 to 015 go on as planned.
+
+THE NEW SERIES IS 'INSIDE YOUR BODY' (Ayman, 23 Dec: 'I love this series', then 'Can u make 10 videos'). 026 to 035 (files Body_01 to Body_10) are made, checked and READY: one a day from 30 Dec to 8 Jan, first READY row of LOG.md, do not make them again. From 9 Jan every new episode is one more of this series, same man, voice and look, unless the numbers or Ayman say otherwise; this replaces the topic table of PLAN_23.md (its weekly reviews and dates stay).
+
+How a Body episode is built: `script.json` (8 short lines), `cues.py` (kit/drama.py plus sounds at exact moments), `scene3d.js` = `play({hi, shots:[8 functions]})`. `kit/body.js`: the man with the glass head and glass torso (dress('torso') or 'pj'), organs OR, setWater, paint, face, arms, tunnel, cells, dots, pool, tag, big, day. `kit/parts.js`: characters and sets (KID kidney, HT heart, EB eyeball, TE teeth, BA bacteria, JO joint, MO mouth, mkHand, mkGlass, mkCarrot, SEA, ecg, pill). Always look at the stills sheet before the video. Facts from a search, sources in LOG.md; nothing that teaches self-harm, extreme fasting or drugs.
 
 
 ## 1. 23 to 29 Dec: upload the 7 pizza episodes that are READY
 009 Mercury (23 Dec) - 010 Mars (24) - 011 Jupiter (Fri 25, 23:00) - 012 Saturn (26) - 013 Uranus (27) - 014 Neptune (28) - 015 Pluto (29). They were made and checked on 23 Dec, and Ayman has the files. Do NOT make them again. Each day: take the first row in LOG.md that says READY, NOT UPLOADED; check that the channel does not have it; upload the mp4 in the repo root with the text in `episodes/NNN/upload.md`; put the id and date in LOG.md. Windsor allows 1 YouTube upload a day (resets 10:00 Cairo). If a day was missed, the others move back by a day, and so does the plan.
 
-## 2. 30 Dec to 8 Jan: PLANET ISLAND season 1, READY
-016 to 025 (files Planet_Island_01 to 10) were made and checked on 23 Dec. Same rule: upload the first READY row of LOG.md, in order, never two on one day, do not make them again. The order matters: it is one story.
+## 2. 30 Dec to 8 Jan: INSIDE YOUR BODY, READY
+026 to 035. Upload the first READY row of LOG.md each day, never two on one day.
 
-## 3. From 9 Jan: PLAN_23.md
-Episodes 026 to 038, one new episode a day. Quality bar: 016 to 025.
+## 3. From 9 Jan: more INSIDE YOUR BODY
+One new episode a day from 036. Quality bar: 026 to 035.
 
 ### Planet Island: how an episode is built
 `kit/island.js` holds the island, the confession booth, 17 characters (sun, pluto, mercury, venus, earth, moon, mars, jupiter, saturn, uranus, neptune, nine, eris, ceres, makemake, haumea, hole), moods (happy smug angry shock sad cry sus dark scared), arm poses, props and shots (solo, duo, tower, boss, group; sets isle, night, booth, space, dark). An episode is only `script.json` (who, say, caps, gap, sid, pitch, speed, sfx, mood) and a list of shots in `scene3d.js`: copy 021 or 025. `cues.py` is one line: `exec(open('kit/drama.py').read())`. Lips move by themselves with the voice. Voices per character: see any script.json; keep them the same.

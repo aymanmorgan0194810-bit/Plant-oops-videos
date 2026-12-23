@@ -1,0 +1,149 @@
+{
+ "title": "What If You Ate Too Many Carrots?",
+ "lines": [
+  {
+   "say": "This man eats ten carrots a day.",
+   "caps": [
+    [
+     "THIS MAN EATS",
+     16
+    ],
+    [
+     "10 CARROTS A DAY",
+     29
+    ]
+   ],
+   "gap": 0.25,
+   "speed": 1.08,
+   "sfx": "crunch",
+   "mood": "funny"
+  },
+  {
+   "say": "Carrots are full of an orange color called beta carotene.",
+   "caps": [
+    [
+     "CARROTS ARE FULL OF",
+     22
+    ],
+    [
+     "AN ORANGE COLOR",
+     18
+    ]
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "sfx": "",
+   "mood": "funny"
+  },
+  {
+   "say": "Your body turns some of it into vitamin, ay.",
+   "caps": [
+    [
+     "YOUR BODY TURNS SOME",
+     23
+    ],
+    [
+     "INTO VITAMIN A",
+     17
+    ]
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "sfx": "ding",
+   "mood": "happy"
+  },
+  {
+   "say": "But the rest keeps floating in your blood.",
+   "caps": [
+    [
+     "BUT THE REST KEEPS",
+     21
+    ],
+    [
+     "FLOATING IN YOUR BLOOD",
+     25
+    ]
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "sfx": "heart",
+   "mood": "tense"
+  },
+  {
+   "say": "After a few weeks, your nose and hands turn orange.",
+   "caps": [
+    [
+     "AFTER A FEW WEEKS",
+     20
+    ],
+    [
+     "YOUR NOSE AND HANDS",
+     22
+    ],
+    [
+     "TURN ORANGE",
+     14
+    ]
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "sfx": "boom",
+   "mood": "tense"
+  },
+  {
+   "say": "Then, the rest of you.",
+   "caps": [
+    [
+     "THEN,",
+     8
+    ],
+    [
+     "THE REST OF YOU",
+     18
+    ]
+   ],
+   "gap": 0.55,
+   "speed": 1.08,
+   "sfx": "gasp",
+   "mood": "tense"
+  },
+  {
+   "say": "It is harmless. Eat fewer carrots, and it fades.",
+   "caps": [
+    [
+     "IT IS HARMLESS",
+     17
+    ],
+    [
+     "EAT FEWER, AND IT FADES",
+     26
+    ]
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "sfx": "ding",
+   "mood": "happy"
+  },
+  {
+   "say": "But sorry. You still cannot see in the dark.",
+   "caps": [
+    [
+     "BUT SORRY",
+     12
+    ],
+    [
+     "YOU STILL CANNOT",
+     19
+    ],
+    [
+     "SEE IN THE DARK",
+     18
+    ]
+   ],
+   "gap": 1.2,
+   "speed": 1.08,
+   "sfx": "",
+   "mood": "funny"
+  }
+ ]
+}

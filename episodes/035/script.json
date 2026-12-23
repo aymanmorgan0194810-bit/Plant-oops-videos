@@ -1,0 +1,141 @@
+{
+ "title": "What If You Drank No Water For 3 Days?",
+ "lines": [
+  {
+   "say": "This body has had no water for three days.",
+   "caps": [
+    [
+     "THIS BODY HAS HAD",
+     20
+    ],
+    [
+     "NO WATER FOR 3 DAYS",
+     27
+    ]
+   ],
+   "gap": 0.2,
+   "speed": 1.08,
+   "sfx": "boom",
+   "mood": "tense"
+  },
+  {
+   "say": "You are about sixty percent water.",
+   "caps": [
+    [
+     "YOU ARE ABOUT",
+     16
+    ],
+    [
+     "60% WATER",
+     22
+    ]
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "sfx": "splash",
+   "mood": "funny"
+  },
+  {
+   "say": "Day one. Your mouth dries up, and your pee turns dark.",
+   "caps": [
+    [
+     "DAY 1. YOUR MOUTH DRIES UP",
+     34
+    ],
+    [
+     "AND YOUR PEE TURNS DARK",
+     26
+    ]
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "sfx": "",
+   "mood": "sad"
+  },
+  {
+   "say": "With less water in your blood, your heart has to race.",
+   "caps": [
+    [
+     "WITH LESS WATER IN YOUR BLOOD",
+     32
+    ],
+    [
+     "YOUR HEART HAS TO RACE",
+     25
+    ]
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "sfx": "heart",
+   "mood": "tense"
+  },
+  {
+   "say": "Day two. Your brain shrinks a little, and your head hurts.",
+   "caps": [
+    [
+     "DAY 2. YOUR BRAIN SHRINKS A LITTLE",
+     42
+    ],
+    [
+     "AND YOUR HEAD HURTS",
+     22
+    ]
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "sfx": "whoosh",
+   "mood": "dark"
+  },
+  {
+   "say": "Day three. Your kidneys start to shut down.",
+   "caps": [
+    [
+     "DAY 3. YOUR KIDNEYS",
+     27
+    ],
+    [
+     "START TO SHUT DOWN",
+     21
+    ]
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "sfx": "boom",
+   "mood": "dark"
+  },
+  {
+   "say": "Most people cannot last much longer.",
+   "caps": [
+    [
+     "MOST PEOPLE CANNOT",
+     21
+    ],
+    [
+     "LAST MUCH LONGER",
+     19
+    ]
+   ],
+   "gap": 0.5,
+   "speed": 1.08,
+   "sfx": "heart",
+   "mood": "sad"
+  },
+  {
+   "say": "So go drink some water.",
+   "caps": [
+    [
+     "SO GO DRINK",
+     14
+    ],
+    [
+     "SOME WATER",
+     13
+    ]
+   ],
+   "gap": 1.1,
+   "speed": 1.08,
+   "sfx": "splash",
+   "mood": "happy"
+  }
+ ]
+}

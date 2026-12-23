@@ -1,0 +1,5 @@
+exec(open('kit/drama.py').read())
+put(fx,sc[0]+.25,splat(),.5);put(fx,sc[0]+.3,slide(300,700,.35),.3)
+for a_ in(sc[1]+1.7,sc[3]+.12):put(fx,a_-.45,gasp(),.45);put(fx,a_,splash(),.7);put(fx,a_,boom(),.45);put(fx,a_,noise_sweep(.9,2600,300,.5),.5)
+for j in range(6):put(fx,sc[5]+.1+j*(sc[6]-sc[5])*.62/6,pop(420+60*j),.25)
+for j in range(11):put(fx,sc[7]+j*.05,splat(),.18)

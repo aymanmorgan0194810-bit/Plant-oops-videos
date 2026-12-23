@@ -1,0 +1,153 @@
+{
+ "title": "What If You Never Brushed Your Teeth?",
+ "lines": [
+  {
+   "say": "This mouth was not brushed for a year.",
+   "caps": [
+    [
+     "THIS MOUTH WAS NOT",
+     21
+    ],
+    [
+     "BRUSHED FOR A YEAR",
+     21
+    ]
+   ],
+   "gap": 0.25,
+   "speed": 1.08,
+   "sfx": "boom",
+   "mood": "dark"
+  },
+  {
+   "say": "After a few hours, bacteria cover your teeth in slime.",
+   "caps": [
+    [
+     "AFTER A FEW HOURS",
+     20
+    ],
+    [
+     "BACTERIA COVER YOUR TEETH",
+     28
+    ],
+    [
+     "IN SLIME",
+     11
+    ]
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "sfx": "splash",
+   "mood": "funny"
+  },
+  {
+   "say": "They eat your sugar, and make acid.",
+   "caps": [
+    [
+     "THEY EAT YOUR SUGAR",
+     22
+    ],
+    [
+     "AND MAKE ACID",
+     16
+    ]
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "sfx": "sizzle",
+   "mood": "tense"
+  },
+  {
+   "say": "The acid drills holes in your teeth.",
+   "caps": [
+    [
+     "THE ACID DRILLS HOLES",
+     24
+    ],
+    [
+     "IN YOUR TEETH",
+     16
+    ]
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "sfx": "whoosh",
+   "mood": "dark"
+  },
+  {
+   "say": "In a few days, the slime starts turning to stone.",
+   "caps": [
+    [
+     "IN A FEW DAYS",
+     16
+    ],
+    [
+     "THE SLIME STARTS",
+     19
+    ],
+    [
+     "TURNING TO STONE",
+     19
+    ]
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "sfx": "crunch",
+   "mood": "tense"
+  },
+  {
+   "say": "Then your gums swell, and they bleed.",
+   "caps": [
+    [
+     "THEN YOUR GUMS SWELL",
+     23
+    ],
+    [
+     "AND THEY BLEED",
+     17
+    ]
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "sfx": "heart",
+   "mood": "dark"
+  },
+  {
+   "say": "In the end, your teeth can fall out.",
+   "caps": [
+    [
+     "IN THE END, YOUR TEETH",
+     25
+    ],
+    [
+     "CAN FALL OUT",
+     15
+    ]
+   ],
+   "gap": 0.6,
+   "speed": 1.08,
+   "sfx": "",
+   "mood": "sad"
+  },
+  {
+   "say": "Two minutes. Twice a day. Please.",
+   "caps": [
+    [
+     "2 MINUTES",
+     17
+    ],
+    [
+     "TWICE A DAY",
+     14
+    ],
+    [
+     "PLEASE",
+     9
+    ]
+   ],
+   "gap": 1.1,
+   "speed": 1.08,
+   "sfx": "ding",
+   "mood": "happy"
+  }
+ ]
+}

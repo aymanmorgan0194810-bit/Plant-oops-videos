@@ -1,0 +1,5 @@
+exec(open('kit/drama.py').read())
+for j in range(10):put(fx,sc[0]+j*(sc[1]-sc[0])*.085,crunch(6),.28)
+for j in range(6):put(fx,sc[2]+.6+j*.22,ding(),.07)
+put(fx,sc[4]+1.4,slide(300,500,.7),.2)
+put(fx,sc[7]+1.5,boom(),.7);put(fx,sc[7]+1.5,clang(),.4)

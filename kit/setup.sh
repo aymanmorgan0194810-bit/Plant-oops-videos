@@ -17,3 +17,7 @@ grep -q "^kilometers " $X || echo "kilometers k ə l ˈ ɑ m ə ɾ ə ɹ z" >> $
 # Planet Island
 w(){ grep -q "^$1 " $X || echo "$1 $2" >> $X; }
 w lived "l ˈ ɪ v d"; w voted "v ˈ O ɾ ᵻ d"; w centimeters "s ˈ ɛ n t ə m ˌ i ɾ ə ɹ z"; w noticed "n ˈ O ɾ ə s t"; w questions "k w ˈ ɛ s ʧ ə n z"; w "sun's" "s ˈ ʌ n z"; w planets "p l ˈ æ n ə t s"
+# body series
+w swallowed "s w ˈ ɑ l O d"; w makes "m ˈ A k s"; w surrounded "s ə ɹ ˈ W n d ᵻ d"; w cpr "s ˌ i p ˌ i ˈ ɑ ɹ"; w carotene "k ˈ ɛ ɹ ə t ˌ i n"; w brushed "b ɹ ˈ ʌ ʃ t"; w cracked "k ɹ ˈ æ k t"; w knuckles "n ˈ ʌ k ᵊ l z"; w carrots "k ˈ ɛ ɹ ə t s"; w freezes "f ɹ ˈ i z ᵻ z"; w bacteria "b æ k t ˈ ɪ ɹ i ə"
+w gets "ɡ ˈ ɛ t s"; w snot "s n ˈ ɑ t"
+w ay "ˈ A"

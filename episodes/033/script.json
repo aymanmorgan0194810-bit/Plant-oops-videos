@@ -1,0 +1,145 @@
+{
+ "title": "What If You Only Drank Seawater?",
+ "lines": [
+  {
+   "say": "This man drinks only seawater.",
+   "caps": [
+    [
+     "THIS MAN DRINKS",
+     18
+    ],
+    [
+     "ONLY SEAWATER",
+     16
+    ]
+   ],
+   "gap": 0.2,
+   "speed": 1.08,
+   "sfx": "boom",
+   "mood": "tense"
+  },
+  {
+   "say": "The first glass feels great.",
+   "caps": [
+    [
+     "THE FIRST GLASS",
+     18
+    ],
+    [
+     "FEELS GREAT",
+     14
+    ]
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "sfx": "ding",
+   "mood": "funny"
+  },
+  {
+   "say": "But it is too salty for your kidneys.",
+   "caps": [
+    [
+     "BUT IT IS TOO SALTY",
+     22
+    ],
+    [
+     "FOR YOUR KIDNEYS",
+     19
+    ]
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "sfx": "glass",
+   "mood": "tense"
+  },
+  {
+   "say": "To wash out the salt, you pee more than you drank.",
+   "caps": [
+    [
+     "TO WASH OUT THE SALT, YOU PEE",
+     32
+    ],
+    [
+     "MORE THAN YOU DRANK",
+     22
+    ]
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "sfx": "splash",
+   "mood": "funny"
+  },
+  {
+   "say": "So every glass makes you more thirsty.",
+   "caps": [
+    [
+     "SO EVERY GLASS MAKES YOU",
+     27
+    ],
+    [
+     "MORE THIRSTY",
+     15
+    ]
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "sfx": "boom",
+   "mood": "tense"
+  },
+  {
+   "say": "The salt pulls water out of your cells, and they shrink.",
+   "caps": [
+    [
+     "THE SALT PULLS WATER",
+     23
+    ],
+    [
+     "OUT OF YOUR CELLS",
+     20
+    ],
+    [
+     "AND THEY SHRINK",
+     18
+    ]
+   ],
+   "gap": 0.4,
+   "speed": 1.08,
+   "sfx": "whoosh",
+   "mood": "dark"
+  },
+  {
+   "say": "You can die of thirst, surrounded by water.",
+   "caps": [
+    [
+     "YOU CAN DIE OF THIRST",
+     24
+    ],
+    [
+     "SURROUNDED BY WATER",
+     22
+    ]
+   ],
+   "gap": 0.6,
+   "speed": 1.08,
+   "sfx": "boom",
+   "mood": "sad"
+  },
+  {
+   "say": "So never drink the ocean.",
+   "caps": [
+    [
+     "SO NEVER DRINK",
+     17
+    ],
+    [
+     "THE OCEAN",
+     12
+    ]
+   ],
+   "gap": 1.1,
+   "speed": 1.08,
+   "sfx": "ding",
+   "mood": "happy"
+  }
+ ]
+}

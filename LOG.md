@@ -26,6 +26,16 @@
 | 023 | PLANET NINE Is Here 😱 Ep 8 | ON HOLD, DO NOT UPLOAD (Ayman, 23 Dec) | planned 2027-01-06 22:00 | Hypothetical, 10,000 to 20,000 years a lap: science.nasa.gov/solar-system/planet-x, solarsystem.nasa.gov/planet9. Mercury 88 days: NASA |
 | 024 | The Sun Will EAT Us All ☀️ Ep 9 | ON HOLD, DO NOT UPLOAD (Ayman, 23 Dec) | planned 2027-01-07 22:00 | Red giant in about 5 billion years, swallows Mercury and Venus, maybe Earth: spaceplace.nasa.gov sun-age, space.com/14732 (same sources as 006), livescience.com will-earth-ever-lose-its-moon |
 | 025 | Pluto's FINAL Choice 👑 Season Finale | ON HOLD, DO NOT UPLOAD (Ayman, 23 Dec) | planned 2027-01-08 23:00 | Five official dwarf planets: Ceres, Pluto, Eris, Haumea, Makemake (IAU, NASA). Without the Sun the planets freeze: see sources of 006 |
+| 026 | What If You NEVER Slept? 😵 11 Days Awake | READY, NOT UPLOADED | planned 2026-12-30 22:00 | npr.org 2024/01/28 (264 h, Jan 1964), gpb.org, nih.gov local sleep, wikipedia Randy Gardner |
+| 027 | Can You SNEEZE Your Eyes Out? 🤧👀 | READY, NOT UPLOADED | planned 2026-12-31 22:00 | sciencealert.com, nbcnews.com, scienceabc.com, pbs.org (reflex, six muscles, myth) |
+| 028 | What If You NEVER Brushed Your Teeth? 🦷🦠 | READY, NOT UPLOADED | planned 2027-01-01 23:00 | Plaque in hours: geo.tv Dr Eskander, biologyinsights.com. Tartar from 24-72 h to about 12 days: peopledaily.digital, spokesman.com, biologyinsights.com. Holes and tooth loss: healthline.com |
+| 029 | What If Your HEART Stopped For 10 Seconds? 💔 | READY, NOT UPLOADED | planned 2027-01-02 22:00 | Unconscious in 10-30 s: rochesterregional.org cpr-brain-function; seconds: med.nyu.edu parnia-lab. CPR keeps blood flowing, does not restart the heart: health.harvard.edu; 100-120 a minute: heart.org |
+| 030 | You Swallowed Your GUM. Now What? 🫧 | READY, NOT UPLOADED | planned 2027-01-03 22:00 | mayoclinic.org faq-20058446, scientificamerican.com, clevelandclinic.org, kidshealth.org |
+| 031 | What Is BRAIN FREEZE Really? 🍦🧠 | READY, NOT UPLOADED | planned 2027-01-04 22:00 | health.harvard.edu, hopkinsmedicine.org how-to-ease-brain-freeze (tongue), uclahealth.org (cause still debated) |
+| 032 | Is Cracking Your KNUCKLES Bad? 🤜💥 | READY, NOT UPLOADED | planned 2027-01-05 22:00 | Unger, 50 years, twice a day: scientificamerican.com crack-research. Gas cavity on MRI: ualberta.ca April 2015. Larger study, no link: scienceblog.com |
+| 033 | What If You Only Drank SEAWATER? 🌊 | READY, NOT UPLOADED | planned 2027-01-06 22:00 | oceanservice.noaa.gov/facts/drinksw.html, usgs.gov, livescience.com |
+| 034 | What If You Ate TOO MANY Carrots? 🥕🧡 | READY, NOT UPLOADED | planned 2027-01-07 22:00 | health.clevelandclinic.org carotenemia, medicinenet.com (10 a day, a couple of weeks), aol.com |
+| 035 | What If You Drank NO WATER For 3 Days? 💧💀 | READY, NOT UPLOADED | planned 2027-01-08 23:00 | medicalnewstoday.com 325174 (about 3 days), popsci.com dehydration (55-65% water, dark urine, heart rate), bigthink.com (brain contracts) |
 
 # What the numbers say
 (newest first, 1 line a week)

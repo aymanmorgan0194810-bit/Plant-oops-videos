@@ -1,0 +1,137 @@
+{
+ "title": "You Swallowed Your Gum. Now What?",
+ "lines": [
+  {
+   "say": "You just swallowed your gum. Now what?",
+   "caps": [
+    [
+     "YOU JUST SWALLOWED",
+     21
+    ],
+    [
+     "YOUR GUM. NOW WHAT?",
+     22
+    ]
+   ],
+   "gap": 0.2,
+   "speed": 1.08,
+   "sfx": "pop",
+   "mood": "funny"
+  },
+  {
+   "say": "People say it stays inside you for seven years.",
+   "caps": [
+    [
+     "PEOPLE SAY IT STAYS",
+     22
+    ],
+    [
+     "INSIDE YOU FOR 7 YEARS",
+     30
+    ]
+   ],
+   "gap": 0.25,
+   "speed": 1.08,
+   "sfx": "heart",
+   "mood": "tense"
+  },
+  {
+   "say": "That is a myth.",
+   "caps": [
+    [
+     "THAT IS A MYTH",
+     17
+    ]
+   ],
+   "gap": 0.45,
+   "speed": 1.08,
+   "sfx": "boom",
+   "mood": "funny"
+  },
+  {
+   "say": "First, it drops into your stomach acid.",
+   "caps": [
+    [
+     "FIRST, IT DROPS INTO",
+     23
+    ],
+    [
+     "YOUR STOMACH ACID",
+     20
+    ]
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "sfx": "splash",
+   "mood": "dark"
+  },
+  {
+   "say": "The acid melts the sugar, but not the rubbery part.",
+   "caps": [
+    [
+     "THE ACID MELTS THE SUGAR",
+     27
+    ],
+    [
+     "BUT NOT THE RUBBERY PART",
+     27
+    ]
+   ],
+   "gap": 0.3,
+   "speed": 1.08,
+   "sfx": "sizzle",
+   "mood": "dark"
+  },
+  {
+   "say": "So your gut squeezes it along, like everything else.",
+   "caps": [
+    [
+     "SO YOUR GUT SQUEEZES IT",
+     26
+    ],
+    [
+     "LIKE EVERYTHING ELSE",
+     23
+    ]
+   ],
+   "gap": 0.35,
+   "speed": 1.08,
+   "sfx": "",
+   "mood": "funny"
+  },
+  {
+   "say": "A few days later, splash.",
+   "caps": [
+    [
+     "A FEW DAYS LATER",
+     19
+    ],
+    [
+     "SPLASH!",
+     10
+    ]
+   ],
+   "gap": 0.75,
+   "speed": 1.08,
+   "sfx": "",
+   "mood": "funny"
+  },
+  {
+   "say": "Just do not swallow a whole pack.",
+   "caps": [
+    [
+     "JUST DO NOT SWALLOW",
+     22
+    ],
+    [
+     "A WHOLE PACK",
+     15
+    ]
+   ],
+   "gap": 1.1,
+   "speed": 1.08,
+   "sfx": "ding",
+   "mood": "happy"
+  }
+ ]
+}
