@@ -1,3 +1,5 @@
+PLANET ISLAND IS ON HOLD (23 Dec 2026): Ayman watched it and does not like it. Never upload 016 to 025, and do not make season 2 or anything else with that cast, unless he says so. The pizza episodes 009 to 015 go on as planned. If no new series has been agreed in this file by 30 Dec, make and upload nothing: do the numbers and the comments, and ask him.
+
 # 23-day growth plan (updated 23 Dec 2026 with Ayman)
 Episodes 016 to 038, one a day, 30 Dec 2026 to 21 Jan 2027, after the 7 pizza episodes (009 to 015). Ayman asked for a series that is not about pizza and has a real chance to go viral, chose the reality-show drama of the planets, and had all 10 episodes made at once.
 

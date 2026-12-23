@@ -1,6 +1,9 @@
 # CURRENT SERIES (updated 23 Dec 2026 with Ayman)
 This section wins over everything below it where they differ.
 
+PLANET ISLAND IS ON HOLD (23 Dec 2026): Ayman watched it and does not like it. Never upload 016 to 025, and do not make season 2 or anything else with that cast, unless he says so. The pizza episodes 009 to 015 go on as planned. If no new series has been agreed in this file by 30 Dec, make and upload nothing: do the numbers and the comments, and ask him.
+
+
 ## 1. 23 to 29 Dec: upload the 7 pizza episodes that are READY
 009 Mercury (23 Dec) - 010 Mars (24) - 011 Jupiter (Fri 25, 23:00) - 012 Saturn (26) - 013 Uranus (27) - 014 Neptune (28) - 015 Pluto (29). They were made and checked on 23 Dec, and Ayman has the files. Do NOT make them again. Each day: take the first row in LOG.md that says READY, NOT UPLOADED; check that the channel does not have it; upload the mp4 in the repo root with the text in `episodes/NNN/upload.md`; put the id and date in LOG.md. Windsor allows 1 YouTube upload a day (resets 10:00 Cairo). If a day was missed, the others move back by a day, and so does the plan.
 
