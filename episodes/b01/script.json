@@ -1,0 +1,161 @@
+{
+"title": "What If You Never Slept?",
+"lines": [
+{
+"say": "This brain has not slept for eleven days.",
+"caps": [
+[
+"THIS BRAIN HAS NOT",
+15
+],
+[
+"SLEPT FOR 11 DAYS",
+20
+]
+],
+"gap": 0.2,
+"speed": 1.08,
+"sfx": "boom",
+"mood": "tense"
+},
+{
+"say": "In nineteen sixty four, a student really did this.",
+"caps": [
+[
+"IN 1964, A STUDENT",
+26
+],
+[
+"REALLY DID THIS",
+15
+]
+],
+"gap": 0.2,
+"speed": 1.08,
+"sfx": "ding",
+"mood": "funny"
+},
+{
+"say": "On day three, he felt sick, and started forgetting things.",
+"caps": [
+[
+"ON DAY 3, HE FELT SICK",
+22
+],
+[
+"AND STARTED FORGETTING",
+20
+],
+[
+"THINGS",
+6
+]
+],
+"gap": 0.25,
+"speed": 1.08,
+"sfx": "pop",
+"mood": "sad"
+},
+{
+"say": "Then he saw things that were not there.",
+"caps": [
+[
+"THEN HE SAW THINGS",
+17
+],
+[
+"THAT WERE NOT THERE",
+19
+]
+],
+"gap": 0.55,
+"speed": 1.08,
+"sfx": "heart",
+"mood": "dark"
+},
+{
+"say": "When you are this tired, parts of your brain can fall asleep while you are still awake.",
+"caps": [
+[
+"WHEN YOU ARE THIS TIRED",
+22
+],
+[
+"PARTS OF YOUR BRAIN",
+18
+],
+[
+"CAN FALL ASLEEP",
+15
+],
+[
+"WHILE YOU ARE AWAKE",
+24
+]
+],
+"gap": 0.3,
+"speed": 1.08,
+"sfx": "whoosh",
+"mood": "dark"
+},
+{
+"say": "On day eleven, they asked him to count down from one hundred, by sevens.",
+"caps": [
+[
+"ON DAY 11, THEY ASKED HIM",
+24
+],
+[
+"TO COUNT DOWN FROM 100",
+26
+],
+[
+"BY SEVENS",
+10
+]
+],
+"gap": 0.2,
+"speed": 1.08,
+"sfx": "boom",
+"mood": "tense"
+},
+{
+"say": "He stopped at sixty five. He forgot what he was doing.",
+"caps": [
+[
+"HE STOPPED AT 65",
+24
+],
+[
+"HE FORGOT WHAT",
+14
+],
+[
+"HE WAS DOING",
+12
+]
+],
+"gap": 0.7,
+"speed": 1.08,
+"sfx": "",
+"mood": "funny"
+},
+{
+"say": "So please. Go to sleep.",
+"caps": [
+[
+"SO PLEASE.",
+10
+],
+[
+"GO TO SLEEP",
+12
+]
+],
+"gap": 1.0,
+"speed": 1.08,
+"sfx": "ding",
+"mood": "happy"
+}
+]
+}
